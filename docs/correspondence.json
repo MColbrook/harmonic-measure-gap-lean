@@ -638,6 +638,14 @@
         "Section 4 normalisation v_0=I(mu)-Phi*mu, integral f=1.",
         "psi is smooth compactly supported, 0<=psi<=1, equal to one on a sufficiently large ball about K."
       ],
+      "lean_hypotheses": [
+        "d>=3; S is a finite positive homothety system with compact nonempty invariant attractor K=S.K.",
+        "Geometry S 1 2: K subset B(0,1/2); the closed images S_i(closed B(0,2)) are pairwise disjoint and contained in B(0,1).",
+        "K has positive Newtonian capacity; its mass-one minimizing equilibrium probability mu has exact dimension s>d-1; q=d-2.",
+        "The probability vacancy has initial value I(mu)-Phi*mu and is evaluated at heat time rho^2.",
+        "psi is smooth compactly supported, 0<=psi<=1, and equals one in a neighbourhood of each point of K."
+      ],
+      "note": "The hypotheses above record the manuscript setup. The formal result proves both estimates for every system satisfying lean_hypotheses, including systems obtained independently of Theorem 1.3 with the fixed separation factor two. A cutoff equal to one near K suffices; the larger separation required for Lemma 4.1 and a cutoff equal to one on a sufficiently large ball are not additional formal hypotheses.",
       "conclusions": [
         "lim_{rho->0} integral(psi W)/log(1/rho)=s-q.",
         "liminf_{rho->0} integral(psi H_nn)/log(1/rho)>=s-q-1."

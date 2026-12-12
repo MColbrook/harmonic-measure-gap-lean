@@ -34,13 +34,15 @@ Theorem 1.3 takes an arbitrary compact set $E$ of positive Newtonian capacity. O
 | Lemma 3.1 | [`lemma_3_1`](../Solution.lean#L75) | The supporting-paraboloid entropy estimate with an error $o(\log(1/\rho))$. |
 | Proposition 3.2 | [`proposition_3_2`](../Solution.lean#L85) | The family of dimension bounds for every $0<u<1$, including $D_3\le25/11$. |
 | Lemma 4.1 | [`lemma_4_1`](../Solution.lean#L91) | Conditional equilibrium laws on cylinders approach the parent law as separation increases. Conditional child masses have a positive lower bound. |
-| Lemma 4.2 | [`lemma_4_2`](../Solution.lean#L103) | The gradient integral has the stated limit, and the normal Hessian integral satisfies the stated lower bound. |
+| Lemma 4.2 | [`lemma_4_2`](../Solution.lean#L103) | Under factor-two ball separation and exact equilibrium dimension $s>d-1$, the gradient integral has the stated limit, and the normal Hessian integral satisfies the stated lower bound. |
 | Lemma 4.3 | [`lemma_4_3`](../Solution.lean#L114) | Vanishing energy on the discarded region in the iterated limit and uniform tangent balls on retained word annuli. |
 | Proposition 5.1 | [`proposition_5_1`](../Solution.lean#L128) | The upper limit of the weighted curvature integral is nonpositive for every admissible Borel minorant. |
 | Lemma 6.1 | [`lemma_6_1`](../Solution.lean#L144) | A uniform positive margin in the cubic inequality for $0\le t\le2$ and $p\ge-2$. |
 | Corollary 6.2 | [`corollary_6_2`](../Solution.lean#L148) | The cubic inequality gives the strict three-dimensional bound. |
 | Theorem 6.3 | [`theorem_6_3`](../Solution.lean#L151) | The scalar obstruction and its asymptotic value $e^{-2}$, with $1/13\le\mathcal E_2<4/49$. |
 | Lemma 7.1 | [`lemma_7_1`](../Solution.lean#L157) | A coupling of the two first hits on the same Brownian path, with both mismatch probabilities tending to zero. |
+
+For Lemma 4.2, the manuscript takes a set supplied by Theorem 1.3, sufficiently separated for Lemma 4.1, and a cutoff equal to one on a sufficiently large ball about the set. The formal result applies more generally to every finite positive homothety system in dimension $d\ge3$ whose attractor $K$ has positive capacity, satisfies `Geometry S 1 2`, and has equilibrium probability of exact dimension $s>d-1$. Here `Geometry S 1 2` means that $K\subset B(0,1/2)$ and the closed images $S_i(\overline{B(0,2)})$ are pairwise disjoint and contained in $B(0,1)$. The cutoff may be any smooth compactly supported $\psi$ with $0\le\psi\le1$ that equals one in a neighbourhood of each point of $K$. Thus the formal hypotheses cover systems obtained independently of Theorem 1.3, with the fixed separation factor two and a cutoff equal to one only near the attractor. Both estimates hold under these broader hypotheses.
 
 In the heat estimates, time is $\rho^2$. For the mass-one equilibrium probability $\mu$, the initial vacancy is $I(\mu)-\Phi*\mu$. Proposition 5.1 allows Borel minorants of at most linear growth satisfying the uniform cutoff bound. Its upper limit takes values in the extended reals. In Lemma 7.1 the finite capacity and mesh conditions are hypotheses, and the matching estimates are conclusions. The distance tolerance is three times the largest radius in the relevant band. The construction in Theorem 1.3 supplies the necessary finite data.
 
