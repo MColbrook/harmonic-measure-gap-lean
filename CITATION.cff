@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "Please cite the accompanying paper when using this formalisation."
+title: A dimension-independent gap for harmonic measure
+type: software
+authors:
+  - family-names: Colbrook
+    given-names: Matthew J.
+  - family-names: Sadeghi
+    given-names: Siavash
+license: Apache-2.0
+preferred-citation:
+  type: article
+  authors:
+    - family-names: Colbrook
+      given-names: Matthew J.
+    - family-names: Sadeghi
+      given-names: Siavash
+  title: A dimension-independent gap for harmonic measure
+  journal: arXiv
+  year: 2026
+  url: https://arxiv.org/abs/2612.11001v1
+  doi: 10.48550/arXiv.2612.11001

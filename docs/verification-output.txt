@@ -1,0 +1,65 @@
+Executed commands and output
+
+Commands were run from the project root. Executable names below omit their
+installation prefixes. The build summary, the complete axiom-query output
+and the final checker messages are reproduced verbatim.
+
+$ lake build
+Build completed successfully (10614 jobs).
+
+$ lake env lean Axioms.lean
+'PalomarHarmonic.theorem_1_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PalomarHarmonic.theorem_1_2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PalomarHarmonic.theorem_1_3' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PalomarHarmonic.theorem_1_3_sup_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PalomarHarmonic.theorem_1_3_sup_any' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PalomarHarmonic.lemma_2_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PalomarHarmonic.lemma_2_2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PalomarHarmonic.lemma_3_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PalomarHarmonic.proposition_3_2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PalomarHarmonic.lemma_4_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PalomarHarmonic.lemma_4_2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PalomarHarmonic.lemma_4_3' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PalomarHarmonic.proposition_5_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PalomarHarmonic.lemma_6_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PalomarHarmonic.corollary_6_2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PalomarHarmonic.theorem_6_3' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PalomarHarmonic.lemma_7_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PalomarHarmonic.brownian' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PalomarHarmonic.equilibrium' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+$ python3 scripts/check.py
+lake comparator --config .lake/comparison-egn2v11i/comparator.json
+Running con-ron kernel on solution
+con-ron: accepted 78687 declarations (--verified)
+con-ron kernel accepts the solution
+Running nanoda kernel on solution
+nanoda kernel accepts the solution
+Running Lean default kernel on solution
+Lean default kernel accepts the solution
+Your solution is okay!
+
+Additional axiom queries (standard input shown as a shell here-document):
+$ lake env lean --stdin <<'LEAN'
+module
+
+public import BishopConsequences
+public import HarmonicMeasure.ScalarCertificate
+
+#print axioms HarmonicMeasure.Paper.strict_bishop_dimension_bound
+#print axioms HarmonicMeasure.Paper.strict_bishop_bourgain_bound
+#print axioms HarmonicMeasure.Paper.bourgain_constant_ne_bishop_value
+#print axioms HarmonicMeasure.Scalar.cubic_certificate
+#print axioms HarmonicMeasure.Scalar.log_r_upper
+#print axioms HarmonicMeasure.Scalar.log_r_lower
+#print axioms HarmonicMeasure.Scalar.Fast128.logarithms_checked
+#print axioms HarmonicMeasure.Scalar.Fast128.bernstein_table_checked
+LEAN
+'HarmonicMeasure.Paper.strict_bishop_dimension_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HarmonicMeasure.Paper.strict_bishop_bourgain_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HarmonicMeasure.Paper.bourgain_constant_ne_bishop_value' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HarmonicMeasure.Scalar.cubic_certificate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HarmonicMeasure.Scalar.log_r_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HarmonicMeasure.Scalar.log_r_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HarmonicMeasure.Scalar.Fast128.logarithms_checked' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HarmonicMeasure.Scalar.Fast128.bernstein_table_checked' depends on axioms: [propext, Classical.choice, Quot.sound]

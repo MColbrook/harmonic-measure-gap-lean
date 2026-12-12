@@ -1,0 +1,123 @@
+{
+  "format": 1,
+  "input_sha256": "863e3f8cc964b05d833cfaa0c5516128921dfba8caad69d5fefaed8ce6911a29",
+  "input_count": 1569,
+  "control_file_sha256": {
+    "Challenge.lean": "1f53c5727c165ad25d6995720e7ae94cd92a02b4cc994f4c52bc8215ca8df709",
+    "Solution.lean": "2abb473f1d76f2b94e651986d09ce96c5e63eb419e634cd682c46b3fe677e9f0",
+    "Axioms.lean": "5364f89668a57d2a4384ab2c8c5ec6770923ed4cc169bbb9244da68b91b11631",
+    "lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c",
+    "lakefile.toml": "eedaed165065fef69bf81fa7149311548eb8b00ad79754daf7acc397df5372ad",
+    "lake-manifest.json": "adecff76d7766b9ca3521797a7fc927cc9809e40ab375c271e0bbc81da4e6f59",
+    "comparator.json": "520cebfd47262ff5108ecf74dee7af457c15d62edd952ef397815dfe81b65c22",
+    "scripts/check.py": "7930a32866f805380fb5338e555e04303ab5265706f82c15495200a80dcd0304"
+  },
+  "toolchain": {
+    "lean": "4.35.0",
+    "lean_commit": "eb6cafb7290e8bd5f2937522d8d804f58f02bafc",
+    "lake": "5.0.0-src+eb6cafb",
+    "nanoda": "0.4.19",
+    "con-ron": "bundled with Lean 4.35.0",
+    "python": "3.10.12",
+    "bubblewrap": "0.6.1",
+    "platform": "Linux 5.15.0-198-generic x86_64",
+    "binary_sha256": {
+      "lean": "bf8d54e4714cc4b03d3f6bb34c83b7202b87e49c8bfcbff6895c085bb90ceb38",
+      "lake": "8ba83c98f76562d03b8dbc33f1057151ba6cbb121679dde76b2260ccc90495e1",
+      "leanexport": "f6a6483d518a11b323c28b9bac176d2220df0e9fc3230833815db9586669c074",
+      "leanchecker": "12c38901cdbfab178f1bf6145dd30012e9a3b2c11ca695292a5884fa3cbaddb6",
+      "con-ron": "60f4ca9fb9436c323789fa49aae33af6dcd1b9b54b43a66b461779ce79fd8eec",
+      "nanoda_bin": "cbf13950fc4a48f635a0beceeb5ed32dd82568b870cfd081b6391c1f2cf02ba5"
+    }
+  },
+  "lake_dependency_revisions": {
+    "mathlib": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+    "plausible": "dfa4f38190d07c37e315953e08b90fe2d95b3c24",
+    "LeanSearchClient": "d6b4c7be5be75ec4917c873ac50c756dc1436372",
+    "importGraph": "a41f0e9a4dea23188ea9cc1c41ac9f8bbafe0b93",
+    "proofwidgets": "df72b022e558978a1c50264cfc4d7fec86fa8e04",
+    "aesop": "4a174c490d8707121c4a9290800489f105d85e07",
+    "Qq": "dce0ad79c486cb1fb504af04f953c3466b0c6db8",
+    "batteries": "66e469188fe07963e5cf666c7d4433f45b8131c5",
+    "Cli": "c24fe6078c630e89b489bffe59b3e20ac30d12c8"
+  },
+  "resource_settings": {
+    "cpu_affinity_count": 16,
+    "lean_num_threads": 4,
+    "soft_open_file_limit": 65536,
+    "memory_limit_bytes": 32212254720,
+    "memory_high_bytes": 31138512896,
+    "memory_swap_limit_bytes": 0,
+    "sampling_interval_seconds": 0.5,
+    "timeout_seconds": 19800,
+    "initial_project_build_directory": "absent",
+    "dependency_objects": "cached and read-only",
+    "network": "isolated"
+  },
+  "stages": [
+    {
+      "command": "lake build",
+      "exit_code": 0,
+      "seconds": 2090.781,
+      "sampled_peak_cgroup_bytes": 10504294400,
+      "full_output_sha256": "5a337b05cc3d8e5e4aebe43f4054507c330c0eaf4b80e7cc2c88996480bb5adf"
+    },
+    {
+      "command": "lake env lean Axioms.lean",
+      "exit_code": 0,
+      "seconds": 41.114,
+      "sampled_peak_cgroup_bytes": 6725120000,
+      "full_output_sha256": "91c90af479eb5f2d5ce90254c7f9fd86c6871b76a892084b207be896a8bc8b85"
+    },
+    {
+      "command": "python3 scripts/check.py",
+      "exit_code": 0,
+      "seconds": 872.395,
+      "sampled_peak_cgroup_bytes": 17415553024,
+      "full_output_sha256": "16ba5113c5fc39e7d6e11e0fbd285c270bb1c4e01af83ff92ab07a234e4773d5"
+    }
+  ],
+  "total_wall_seconds": 3006.336,
+  "largest_sampled_cgroup_bytes": 17415553024,
+  "cgroup_event_increments": {
+    "low": 0,
+    "high": 0,
+    "max": 0,
+    "oom": 0,
+    "oom_kill": 0
+  },
+  "theorems_compared": 17,
+  "constructions_compared": 2,
+  "build_warning_lines": 1690,
+  "challenge_placeholder_warnings": 19,
+  "axiom_reports": 19,
+  "observed_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "additional_axiom_queries": {
+    "command": "lake env lean --stdin",
+    "exit_code": 0,
+    "seconds": 28.954500690102577,
+    "reports": 8,
+    "query_sha256": "6c76f501d786b5deac6e27846e7bb69fb51b8f2de4d28ff72c335d19b82ee232",
+    "output_sha256": "521c22dbcc60f385a072b0443a2f23f52a5a796ff429eced940961d9678fe25a"
+  },
+  "solution_export_declarations": 78687,
+  "accepting_kernels": [
+    "con-ron (--verified)",
+    "NanoDa",
+    "Lean default"
+  ],
+  "input_and_dependency_checks": "unchanged before and after the checks",
+  "formalization_yaml_validation": {
+    "schema_revision": "99c678e569c7c4c0772db297c5ddd5e4c9b6322e",
+    "schema_sha256": "25ff6b25ca4511635aff4443cf20480c15e59dddf19591c730950b442ea54fce",
+    "file_sha256": "95ae768b3672fd4c3d856d752179fe3bc9aeae7c4b11280649c58cd7ae5f44ee",
+    "python": "3.9.5",
+    "pyyaml": "6.0.2",
+    "jsonschema": "4.25.1",
+    "status": "PASS"
+  }
+}

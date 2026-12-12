@@ -1,0 +1,3487 @@
+{
+  "paper": "arXiv:2612.11001v1",
+  "source_locator": "Section and line numbers refer to the authors’ TeX of 7 December 2026.",
+  "source_tex_sha256": "3197b123172a2ed4075579382f5cca746ecb911b9aeddb0292c96ff338b9b03f",
+  "definitions": [
+    {
+      "id": "D01",
+      "term": "Domain and harmonic measure",
+      "section": "1",
+      "source_lines": [
+        53,
+        55
+      ],
+      "meaning": "Omega is a proper domain in Euclidean R^d (open and connected under the standard domain convention); x lies in Omega; tau_Omega is the first Brownian exit time; for Borel A, omega_Omega^x(A)=P^x(tau_Omega finite and X_tau in A). The measure may be a subprobability in unbounded domains."
+    },
+    {
+      "id": "D02",
+      "term": "Upper Hausdorff dimension of a measure",
+      "section": "1",
+      "source_lines": [
+        55,
+        59
+      ],
+      "meaning": "For every nonzero finite Borel nu, upper_dim_H(nu)=inf{dim_H A : A Borel subset R^d, nu(R^d minus A)=0}. This is the upper Hausdorff dimension of the measure, not the dimension of its support and not upper packing dimension."
+    },
+    {
+      "id": "D03",
+      "term": "Global supremum and Bourgain constant",
+      "section": "1",
+      "source_lines": [
+        60,
+        60
+      ],
+      "meaning": "D_d is the supremum of upper_dim_H(omega_Omega^x) over all domains Omega and poles x for which omega is nonzero. b_d=d-D_d."
+    },
+    {
+      "id": "D04",
+      "term": "Capacity and normalised equilibrium measure",
+      "section": "1",
+      "source_lines": [
+        91,
+        91
+      ],
+      "meaning": "cap(E) is Newtonian capacity. For cap(E)>0, mu_E is the equilibrium measure normalised to total mass one. Nonpolar means positive Newtonian capacity."
+    },
+    {
+      "id": "D05",
+      "term": "Exact dimensionality",
+      "section": "1",
+      "source_lines": [
+        91,
+        91
+      ],
+      "meaning": "nu is exact dimensional with dimension s when log(nu(B(x,r)))/log(r) tends to s as r decreases to zero for nu-almost every x."
+    },
+    {
+      "id": "D06",
+      "term": "Self-similar construction and parent ball",
+      "section": "1",
+      "source_lines": [
+        93,
+        100
+      ],
+      "meaning": "K is the attractor of finitely many homotheties S_i(x)=z_i+r_i*x with 0<r_i<1. The ball B is centred at the origin. aB is the concentric ball with radius multiplied by a. Closed enlarged first-generation balls are used in (1.1)."
+    },
+    {
+      "id": "D07",
+      "term": "Global dimension and logarithm convention",
+      "section": "2",
+      "source_lines": [
+        150,
+        150
+      ],
+      "meaning": "Throughout the proof d>=3 is an integer, m=d-1 and q=d-2. Logarithms are natural except Section 7, where logarithms are base two."
+    },
+    {
+      "id": "D08",
+      "term": "Newtonian kernel, potential and energy",
+      "section": "2",
+      "source_lines": [
+        150,
+        154
+      ],
+      "meaning": "Phi(x)=c_d*norm(x)^(-q), normalised distributionally by -Delta Phi=delta_0. Potential of finite positive nu is Phi*nu. Energy I(nu)=double integral Phi(x-y) dnu(x)dnu(y)."
+    },
+    {
+      "id": "D09",
+      "term": "Capacitary measure and quasi-everywhere",
+      "section": "2",
+      "source_lines": [
+        155,
+        155
+      ],
+      "meaning": "e_K is capacitary, mass cap(K); mu_K=e_K/cap(K); u_K=Phi*e_K<=1 everywhere and equals 1 outside a capacity-zero exceptional set on K. I(mu_K)=1/cap(K)."
+    },
+    {
+      "id": "D10",
+      "term": "Section 2 heat normalisation",
+      "section": "2",
+      "source_lines": [
+        174,
+        181
+      ],
+      "meaning": "mu=e_K has mass M=cap(K); P_t=exp(t Delta), t=rho^2>0; v_0=1-Phi*mu, v=P_t v_0; f=Delta v=P_t mu; H=D^2v; g=norm(grad v); W=g^2/v; 0<v<=1 and f>0. Integrals use Lebesgue measure unless specified."
+    },
+    {
+      "id": "D11",
+      "term": "Normal direction and critical set",
+      "section": "2",
+      "source_lines": [
+        181,
+        181
+      ],
+      "meaning": "Where g>0, n=grad(v)/g and H_nn=n^T H n. Set H_nn=0 on the critical set; this set has zero Lebesgue volume because v is real analytic and nonconstant."
+    },
+    {
+      "id": "D12",
+      "term": "Local dimension parameters",
+      "section": "2",
+      "source_lines": [
+        184,
+        191
+      ],
+      "meaning": "d-1<s<d; delta=d-s in (0,1); ell=log(1/rho); F compact positive mu mass; C_y point-dependent; epsilon controls mass in closure(U) minus F."
+    },
+    {
+      "id": "D13",
+      "term": "Paraboloid parameters and defect",
+      "section": "3",
+      "source_lines": [
+        233,
+        237
+      ],
+      "meaning": "Opening alpha>0; T_alpha(x)=x-grad(v)(x)/alpha; lambda=lambda_max(H); S_alpha={lambda<=alpha,W/2<=alpha}; E_alpha=1-1_S_alpha det(I-H/alpha)."
+    },
+    {
+      "id": "D14",
+      "term": "Opening threshold and local probability",
+      "section": "3",
+      "source_lines": [
+        252,
+        266
+      ],
+      "meaning": "L=max(1,lambda,W/2). M_psi=integral psi f>0 when psi is nonzero. Jensen uses probability psi*f dx/M_psi."
+    },
+    {
+      "id": "D15",
+      "term": "Refined paraboloid parameters",
+      "section": "3",
+      "source_lines": [
+        272,
+        279
+      ],
+      "meaning": "For 0<u<1, A=(1+u/m)^m, C=((m+1)/m)*(A-1), theta=(1-u)*A. Here A is a scalar, not a Borel set or the Section 4 annular region."
+    },
+    {
+      "id": "D16",
+      "term": "Section 4 rescaled normalisation",
+      "section": "4",
+      "source_lines": [
+        299,
+        303
+      ],
+      "meaning": "Parent B=B(0,1), K subset B/2, mu=mu_K is a probability. v_0=I(mu)-Phi*mu, v=P_(rho^2) v_0, f=P_(rho^2)mu. Relative to Section 2 all of v,f,g,H,W are divided by cap(K); integral f=1."
+    },
+    {
+      "id": "D17",
+      "term": "Cylinder coding",
+      "section": "4",
+      "source_lines": [
+        308,
+        308
+      ],
+      "meaning": "For a finite word w, S_w is the composed homothety, R_w its contraction ratio and p_w=mu(S_wK). For the empty word S_w is identity and R_w=p_w=1."
+    },
+    {
+      "id": "D18",
+      "term": "Curvature and weighting probability",
+      "section": "4",
+      "source_lines": [
+        350,
+        359
+      ],
+      "meaning": "At g>0, h=(H_nn-f)/W=-(v/g) div(n); set h=0 elsewhere. gamma_rho has density psi W/integral psi W. xi=(s-d+1)/(s-d+2)."
+    },
+    {
+      "id": "D19",
+      "term": "Stopped words and annular pieces",
+      "section": "4",
+      "source_lines": [
+        362,
+        367
+      ],
+      "meaning": "A=B minus union_i S_i(closed B). Stop each infinite word at its first prefix with R_w<=rho. U_w(y)=(R_w^q/p_w)v_0(S_wy), u_w,eta=P_eta U_w, eta=rho^2/R_w^2."
+    },
+    {
+      "id": "D20",
+      "term": "Good-gradient region and Hessian norm",
+      "section": "4",
+      "source_lines": [
+        370,
+        381
+      ],
+      "meaning": "G_beta is the union over strict ancestors of stopped words of S_w{y in A: norm(grad u_w,eta(y))>=beta}; |H| is the operator norm. It depends on rho."
+    },
+    {
+      "id": "D21",
+      "term": "Expanding-ball variables",
+      "section": "5",
+      "source_lines": [
+        407,
+        417
+      ],
+      "meaning": "Q(r,y)=max over closed B(y,r) of v. At contact x, centre y=x-r*n(x); z=r*g/v; tangential block T of H/W has trace -h. C_m(z)=(1+h*z/m)^m."
+    },
+    {
+      "id": "D22",
+      "term": "Admissible scalar weight and endpoint",
+      "section": "5",
+      "source_lines": [
+        409,
+        417
+      ],
+      "meaning": "G is nonnegative Lipschitz piecewise C^1 on [0,2], with zG(z) nondecreasing. Continue by 2G(2)/z for z>2. An endpoint is admissible iff 0<t<=2 and h*t>=-m."
+    },
+    {
+      "id": "D23",
+      "term": "Lower-endpoint cutoff",
+      "section": "5",
+      "source_lines": [
+        417,
+        417
+      ],
+      "meaning": "For 0<epsilon<1, chi_epsilon=0 on [0,epsilon], is linear to 1 on [epsilon,2epsilon], and equals 1 afterwards; G_epsilon=G chi_epsilon."
+    },
+    {
+      "id": "D24",
+      "term": "Jacobian block polynomials",
+      "section": "5",
+      "source_lines": [
+        444,
+        450
+      ],
+      "meaning": "H/W has normal/tangential blocks (h_0,u^T;u,T), J(z)=det(I-zT), M(z)=h_0 J(z)+z*u^T cof(I-zT)u; cof is the cofactor matrix."
+    },
+    {
+      "id": "D25",
+      "term": "Contact endpoint and integrated functional",
+      "section": "5",
+      "source_lines": [
+        436,
+        471
+      ],
+      "meaning": "r_*(x) is the right endpoint of contact radii; Gamma_epsilon=zG_epsilon; F_epsilon(r,y)=Q_r^+/r * G_epsilon(r Q_r^+/Q), for 0<r<=1; X=min(2,r_*g/v,g/v)."
+    },
+    {
+      "id": "D26",
+      "term": "Exponential weight constants",
+      "section": "6",
+      "source_lines": [
+        520,
+        520
+      ],
+      "meaning": "a=exp(-2), c=1+a, G(z)=a+exp(-z), Gamma=zG; Gamma_prime=a+(1-z)exp(-z)>=0 for 0<=z<=2."
+    },
+    {
+      "id": "D27",
+      "term": "Cubic weight constants and moments",
+      "section": "6",
+      "source_lines": [
+        556,
+        565
+      ],
+      "meaning": "m=2, tau=99/500, G(0)=1 and G(z)=min(1,tau/z) for z>0; p=h*t>=-2. For L=G or G_epsilon, g_0=L(t), J_i=integral_0^1 w^i L(tw) dw for i=0,1."
+    },
+    {
+      "id": "D28",
+      "term": "Cubic target and margin",
+      "section": "6",
+      "source_lines": [
+        567,
+        594
+      ],
+      "meaning": "c=329/500; T_0=4/53; Delta is a single uniform positive lower bound over all t in [0,2] and p>=-2. Division by t only occurs when 0<t<=2."
+    },
+    {
+      "id": "D29",
+      "term": "Scalar obstruction optimisation",
+      "section": "6",
+      "source_lines": [
+        598,
+        604
+      ],
+      "meaning": "E_m is the supremum of feasible u>=0 over probability laws on R with finite first moment, satisfying the mean curvature constraint and all continuous admissible minorant constraints of Proposition 5.1."
+    },
+    {
+      "id": "D30",
+      "term": "Two-point obstruction constants",
+      "section": "6",
+      "source_lines": [
+        607,
+        621
+      ],
+      "meaning": "A_m=((m+1)/(m-1))^(m+1), H_m=m/(m-1). The law takes H_m with probability 1/(1+A_m), and 0 otherwise. Its mean is H_m/(1+A_m)."
+    },
+    {
+      "id": "D31",
+      "term": "Approximation parameters",
+      "section": "7",
+      "source_lines": [
+        629,
+        641
+      ],
+      "meaning": "After a fixed dilation E subset B(0,1/4) and B=B(0,1); mu=mu_E, alpha=upper_dim_H(mu). For alpha>q choose q<s<alpha, compact F subset E with mu(F)>0 and sigma=mu|F/mu(F) satisfying sigma(B(x,r))<=C_F r^s for all x,r. All logs in Section 7 are base two."
+    },
+    {
+      "id": "D32",
+      "term": "Entropy and contraction",
+      "section": "7",
+      "source_lines": [
+        637,
+        641
+      ],
+      "meaning": "For the n-th IFS, r_i is the i-th ratio and P_i=mu_K_n(S_iK_n). H(P)=-sum_i P_i log P_i and Lambda=sum_i P_i log(1/r_i)."
+    },
+    {
+      "id": "D33",
+      "term": "Capacity-rich scales",
+      "section": "7",
+      "source_lines": [
+        644,
+        659
+      ],
+      "meaning": "Choose q<t<s; Q_j(x) is the half-open dyadic side-2^-j cube containing x; a_j=-log sigma(Q_j(x)); v_j=inf_{k>=j}(a_k-tk); C_0 is an integer with (s-t)C_0>d+2. A level j is regular iff v_j=a_j-tj; u_j is its conditional regularity probability given Q_j."
+    },
+    {
+      "id": "D34",
+      "term": "Radius bands",
+      "section": "7",
+      "source_lines": [
+        662,
+        678
+      ],
+      "meaning": "0<eta<1 fixed; J=O(C_0/eta) bands of levels of width <=eta*n+2; h_l,b_l smallest/largest radii; b_l/h_l<=2^(eta*n+2); W_n=c*n/(J*(log n)^3); N=floor(n^(1/10)); w_n=W_n/(10N). rho_a(z) are selected dyadic radii; O_l,a are unions of balls."
+    },
+    {
+      "id": "D35",
+      "term": "Fine/coarse centres and ratios",
+      "section": "7",
+      "source_lines": [
+        679,
+        692
+      ],
+      "meaning": "Fine meshes h_l; coarse mesh k=2^(-sqrt n); delta_n->0 with k=o(delta_n); fine centres chosen in E intersect V_l after excluding earlier bands; coarse centres maximal k-separated in E at distance >=delta_n from F. Each centre z_i has mesh m_i; L_n->infinity slowly, and r_i=m_i/L_n."
+    },
+    {
+      "id": "D36",
+      "term": "Energy-tail and assigned masses",
+      "section": "7",
+      "source_lines": [
+        685,
+        716
+      ],
+      "meaning": "T(k)=double integral_{norm(x-y)<=2k} norm(x-y)^(-q) dmu(x)dmu(y), tending to zero. Assigned normalised masses pi_i produce Bernoulli beta_n. C_n is its off-diagonal first-generation energy; gamma_n=sum_i pi_i^2 r_i^(-q)=o(1)."
+    },
+    {
+      "id": "D37",
+      "term": "Brownian coupling events",
+      "section": "7",
+      "source_lines": [
+        682,
+        728
+      ],
+      "meaning": "Start X uniformly on sphere radius 2. T first hit E, T_n first hit K_n, I_n index of its hit piece; H_F={T finite,X_T in F}; H_n={T_n finite,I_n fine}; A_n is the simultaneous matching event of Lemma 7.1."
+    },
+    {
+      "id": "D38",
+      "term": "Entropy witness mass",
+      "section": "7",
+      "source_lines": [
+        759,
+        774
+      ],
+      "meaning": "M_i=P(A_n,I_n=i)/P(T_n finite)<=P_i; M=sum_i M_i->mu(F)."
+    },
+    {
+      "id": "D39",
+      "term": "Symbolic equilibrium law",
+      "section": "7",
+      "source_lines": [
+        778,
+        790
+      ],
+      "meaning": "lambda is coding law of mu_K_n, theta the left shift, nu a weak limit of Cesaro averages theta_*^j lambda. For distinct sequences with longest common prefix w, the symbolic distance is R_w."
+    },
+    {
+      "id": "D40",
+      "term": "Numerical certificate domain and settings",
+      "section": "Appendix A",
+      "source_lines": [
+        802,
+        826
+      ],
+      "meaning": "Appendix uses Python 3, python-flint 0.9.0, ctx.prec=112 bits, exact rational subdivision endpoints, initial t split at tau, p compact range [-2,128], tail [128,infinity), p recursion maximum 12, aperture recursion limit 26; source reports 8674 accepted t intervals and maximum aperture depth 16."
+    }
+  ],
+  "numbered_results": [
+    {
+      "number": "1.1",
+      "kind": "theorem",
+      "section": "1",
+      "source_lines": [
+        66,
+        68
+      ],
+      "hypotheses": [
+        "d is an integer at least 3.",
+        "D_d has exactly the harmonic-measure meaning in the introduction, over all proper domains and all poles with nonzero exit law."
+      ],
+      "conclusions": [
+        "D_d <= d - 2/3."
+      ],
+      "declarations": [
+        {
+          "name": "PalomarHarmonic.theorem_1_1",
+          "file": "Solution.lean",
+          "line": 31
+        }
+      ]
+    },
+    {
+      "number": "1.2",
+      "kind": "theorem",
+      "section": "1",
+      "source_lines": [
+        71,
+        82
+      ],
+      "hypotheses": [
+        "d is an integer at least 3; D_d is the supremum defined in the introduction.",
+        "For the more precise claim, m = d-1 >= 3, a=exp(-2), and t_m is the positive root of (1+a+2a/m)*t_m^2+t_m-a=0."
+      ],
+      "conclusions": [
+        "D_3 < 102/49.",
+        "For every integer d >= 4, D_d < d-1+exp(-2).",
+        "For every integer m=d-1 >=3, D_d <= d-2+1/(1-t_m)."
+      ],
+      "declarations": [
+        {
+          "name": "PalomarHarmonic.theorem_1_2",
+          "file": "Solution.lean",
+          "line": 34
+        }
+      ]
+    },
+    {
+      "number": "1.3",
+      "kind": "theorem",
+      "section": "1",
+      "source_lines": [
+        102,
+        112
+      ],
+      "hypotheses": [
+        "d is an integer >=3.",
+        "E is an arbitrary compact nonpolar subset of Euclidean R^d.",
+        "For the enhanced separation conclusion, A_j is any prescribed sequence of real numbers >=2 tending to infinity."
+      ],
+      "conclusions": [
+        "There exists a sequence of nonpolar self-similar compact sets K_j satisfying (1.1).",
+        "Each normalised equilibrium measure mu_K_j is exact dimensional with some dimension s_j.",
+        "cap(K_j) tends to cap(E).",
+        "mu_K_j converges weakly to mu_E.",
+        "liminf_j s_j >= upper Hausdorff dimension(mu_E).",
+        "One parent ball centred at the origin works for all j.",
+        "The balls S_j,i(A_j * closed B) can be required pairwise disjoint and contained in B.",
+        "D_d equals the supremum of upper Hausdorff dimensions of the equilibrium measures of these separated nonpolar self-similar sets whose equilibrium measures are exact dimensional.",
+        "The same supremum identity holds for any fixed enlargement A>=2 replacing 2."
+      ],
+      "declarations": [
+        {
+          "name": "PalomarHarmonic.theorem_1_3",
+          "file": "Solution.lean",
+          "line": 40
+        },
+        {
+          "name": "PalomarHarmonic.theorem_1_3_sup_two",
+          "file": "Solution.lean",
+          "line": 45
+        },
+        {
+          "name": "PalomarHarmonic.theorem_1_3_sup_any",
+          "file": "Solution.lean",
+          "line": 50
+        }
+      ]
+    },
+    {
+      "number": "2.1",
+      "kind": "lemma",
+      "section": "2",
+      "source_lines": [
+        163,
+        165
+      ],
+      "hypotheses": [
+        "d>=3.",
+        "For every compact nonpolar K, upper Hausdorff dimension(mu_K)<=s."
+      ],
+      "conclusions": [
+        "D_d<=s."
+      ],
+      "declarations": [
+        {
+          "name": "PalomarHarmonic.lemma_2_1",
+          "file": "Solution.lean",
+          "line": 55
+        }
+      ]
+    },
+    {
+      "number": "2.2",
+      "kind": "lemma",
+      "section": "2",
+      "source_lines": [
+        184,
+        191
+      ],
+      "hypotheses": [
+        "Global Section 2 convention mu=e_K and mass M=cap(K).",
+        "d-1<s<d; delta=d-s; ell=log(1/rho).",
+        "F subset K is compact with mu(F)>0.",
+        "For every y in F, Phi*mu(y)=1 and mu(B(y,r))<=C_y*r^s for all sufficiently small r>0.",
+        "psi is smooth compactly supported, 0<=psi<=1, and psi=1 near F.",
+        "supp(psi) subset U open, with mu(closure(U)\\F)<=epsilon."
+      ],
+      "conclusions": [
+        "liminf_{rho->0} integral(psi W)/ell >= (2-delta) mu(F).",
+        "liminf_{rho->0} integral(psi H_nn)/ell >= (1-delta) mu(F)-epsilon.",
+        "limsup_{rho->0} integral(psi f log f)/ell <= delta mu(F)+d epsilon."
+      ],
+      "declarations": [
+        {
+          "name": "PalomarHarmonic.lemma_2_2",
+          "file": "Solution.lean",
+          "line": 60
+        }
+      ]
+    },
+    {
+      "number": "3.1",
+      "kind": "lemma",
+      "section": "3",
+      "source_lines": [
+        216,
+        222
+      ],
+      "hypotheses": [
+        "Section 2 heat regularisation for an arbitrary compact nonpolar K.",
+        "psi is any fixed nonnegative smooth compactly supported function.",
+        "rho tends to zero and ell=log(1/rho)."
+      ],
+      "conclusions": [
+        "(1/2) integral(psi W) <= integral(psi f log f)+o(ell)."
+      ],
+      "declarations": [
+        {
+          "name": "PalomarHarmonic.lemma_3_1",
+          "file": "Solution.lean",
+          "line": 75
+        }
+      ]
+    },
+    {
+      "number": "3.2",
+      "kind": "prop",
+      "section": "3",
+      "source_lines": [
+        272,
+        279
+      ],
+      "hypotheses": [
+        "d>=3; m=d-1.",
+        "0<u<1.",
+        "A=(1+u/m)^m, C=((m+1)/m)*(A-1), theta=(1-u)*A."
+      ],
+      "conclusions": [
+        "D_d <= d-(C+theta)/(1+C+theta/2).",
+        "In particular, D_3<=25/11, using u=1/2."
+      ],
+      "declarations": [
+        {
+          "name": "PalomarHarmonic.proposition_3_2",
+          "file": "Solution.lean",
+          "line": 85
+        }
+      ]
+    },
+    {
+      "number": "4.1",
+      "kind": "lemma",
+      "section": "4",
+      "source_lines": [
+        310,
+        318
+      ],
+      "hypotheses": [
+        "K compact nonpolar self-similar, K subset B(0,1)/2.",
+        "Closed enlarged first-generation balls S_i(L closed B) are pairwise disjoint and contained in B.",
+        "L is sufficiently large in terms of d.",
+        "mu=mu_K is normalised."
+      ],
+      "conclusions": [
+        "There is epsilon_L=O_d(L^(-1/3)+L^(-q/3))<1.",
+        "For every finite word w, p_w=mu(S_w K)>0.",
+        "For every Borel A subset K, (1-epsilon_L)mu(A) <= mu(S_w A)/p_w <= (1+epsilon_L)mu(A).",
+        "There is p_*>0 depending on K with p_wi/p_w>=p_* for every word w and digit i."
+      ],
+      "declarations": [
+        {
+          "name": "PalomarHarmonic.lemma_4_1",
+          "file": "Solution.lean",
+          "line": 91
+        }
+      ]
+    },
+    {
+      "number": "4.2",
+      "kind": "lemma",
+      "section": "4",
+      "source_lines": [
+        336,
+        342
+      ],
+      "hypotheses": [
+        "K is one of the exactly dimensional sets supplied by Theorem 1.3, sufficiently separated for Lemma 4.1.",
+        "mu=mu_K has exact dimension s>d-1; q=d-2.",
+        "Section 4 normalisation v_0=I(mu)-Phi*mu, integral f=1.",
+        "psi is smooth compactly supported, 0<=psi<=1, equal to one on a sufficiently large ball about K."
+      ],
+      "conclusions": [
+        "lim_{rho->0} integral(psi W)/log(1/rho)=s-q.",
+        "liminf_{rho->0} integral(psi H_nn)/log(1/rho)>=s-q-1."
+      ],
+      "declarations": [
+        {
+          "name": "PalomarHarmonic.lemma_4_2",
+          "file": "Solution.lean",
+          "line": 103
+        }
+      ]
+    },
+    {
+      "number": "4.3",
+      "kind": "lemma",
+      "section": "4",
+      "source_lines": [
+        370,
+        381
+      ],
+      "hypotheses": [
+        "Global Section 4 setup and stopped cylinders at first R_w<=rho.",
+        "A=B minus union_i S_i(closed B).",
+        "U_w=(R_w^q/p_w)*v_0 o S_w; u_w,eta=P_eta U_w; eta=rho^2/R_w^2.",
+        "G_beta is the union over strict ancestors w of S_w{y in A: norm(grad u_w,eta(y))>=beta}."
+      ],
+      "conclusions": [
+        "lim_{beta->0} limsup_{rho->0} integral_{G_beta complement} psi*(W+operator_norm(H))/log(1/rho)=0.",
+        "On G_beta, operator_norm(H)/W<=C_beta.",
+        "For x in G_beta intersect S_w A, R_w*g(x)/v(x)>=c_beta>0.",
+        "At every such x, a ball of radius kappa_beta R_w is internally tangent to {v<=v(x)}, with 0<kappa_beta<=1."
+      ],
+      "declarations": [
+        {
+          "name": "PalomarHarmonic.lemma_4_3",
+          "file": "Solution.lean",
+          "line": 114
+        }
+      ]
+    },
+    {
+      "number": "5.1",
+      "kind": "prop",
+      "section": "5",
+      "source_lines": [
+        419,
+        429
+      ],
+      "hypotheses": [
+        "Sections 4 and 5 geometric/normalised heat setup.",
+        "m=d-1>=2.",
+        "G:[0,2]->R is nonnegative Lipschitz and piecewise C^1, and z*G(z) is nondecreasing.",
+        "For z>2 continue G(z)=2*G(2)/z.",
+        "A pair (h,t) is admissible iff 0<t<=2 and h*t>=-m.",
+        "G_epsilon=G*chi_epsilon, where chi_epsilon is 0 on [0,epsilon], linear to 1 on [epsilon,2epsilon], then 1.",
+        "B_0 is Borel measurable and abs(B_0(h))<=C*(1+abs h).",
+        "For every admissible (h,t), R_m^G(h,t)>=B_0(h).",
+        "For every admissible (h,t), all sufficiently small epsilon satisfy R_m^{G_epsilon}(h,t)>=-C*(1+abs h), uniformly."
+      ],
+      "conclusions": [
+        "limsup_{rho->0} integral(psi W B_0(h))/log(1/rho)<=0."
+      ],
+      "declarations": [
+        {
+          "name": "PalomarHarmonic.proposition_5_1",
+          "file": "Solution.lean",
+          "line": 128
+        }
+      ]
+    },
+    {
+      "number": "6.1",
+      "kind": "lemma",
+      "section": "6",
+      "source_lines": [
+        567,
+        574
+      ],
+      "hypotheses": [
+        "tau=99/500; G(0)=1 and G(z)=min(1,tau/z) for z>0.",
+        "g_0=G(t), J_0=g_0*(1-log(g_0)), J_1=g_0*(1-g_0/2).",
+        "P(t,p)=(1+p/2)^2*(1-t+p)*g_0+(p*(2*t-p)/2)*(J_0+p*J_1/2)."
+      ],
+      "conclusions": [
+        "There exists a uniform real Delta>0 such that, for every real t in [0,2] and p>=-2, P(t,p)>=(329/500)*(p-4*t/53)+Delta."
+      ],
+      "declarations": [
+        {
+          "name": "PalomarHarmonic.lemma_6_1",
+          "file": "Solution.lean",
+          "line": 144
+        }
+      ]
+    },
+    {
+      "number": "6.2",
+      "kind": "cor",
+      "section": "6",
+      "source_lines": [
+        579,
+        581
+      ],
+      "hypotheses": [
+        "m=2 and the weight G of Lemma 6.1.",
+        "Full assumptions and geometric conclusions of Proposition 5.1 apply."
+      ],
+      "conclusions": [
+        "D_3<102/49."
+      ],
+      "declarations": [
+        {
+          "name": "PalomarHarmonic.corollary_6_2",
+          "file": "Solution.lean",
+          "line": 148
+        }
+      ]
+    },
+    {
+      "number": "6.3",
+      "kind": "theorem",
+      "section": "6",
+      "source_lines": [
+        606,
+        613
+      ],
+      "hypotheses": [
+        "m is an integer >=2.",
+        "A_m=((m+1)/(m-1))^(m+1).",
+        "E_m is the supremum of all u>=0 admitted by a probability law nu on R with finite first moment, satisfying u/(1+u)<=integral h dnu and integral B_0 dnu<=0 for every continuous B_0 paired with G under Proposition 5.1."
+      ],
+      "conclusions": [
+        "E_m >= m/((m-1)*A_m-1).",
+        "lim_{m->infinity} E_m=exp(-2).",
+        "1/13<=E_2<4/49."
+      ],
+      "declarations": [
+        {
+          "name": "PalomarHarmonic.theorem_6_3",
+          "file": "Solution.lean",
+          "line": 151
+        }
+      ]
+    },
+    {
+      "number": "7.1",
+      "kind": "lemma",
+      "section": "7",
+      "source_lines": [
+        721,
+        728
+      ],
+      "hypotheses": [
+        "Full Section 7 construction for E,F,s,eta,K_n and Brownian motion started uniformly on the sphere of radius 2.",
+        "T and T_n are first hitting times of E and K_n.",
+        "H_F={T finite and X_T in F}; H_n={T_n finite and I_n fine}.",
+        "A_n={T,T_n finite, X_T in F_n, I_n fine, norm(X_T-z_I_n)<=C*b_class(I_n)}."
+      ],
+      "conclusions": [
+        "There is C independent of n such that P(H_F minus A_n)+P(H_n minus A_n)->0."
+      ],
+      "declarations": [
+        {
+          "name": "PalomarHarmonic.lemma_7_1",
+          "file": "Solution.lean",
+          "line": 157
+        }
+      ]
+    }
+  ],
+  "formulas": [
+    {
+      "id": "eq:separation",
+      "section": "1",
+      "source_lines": [
+        95,
+        99
+      ],
+      "equation": "1.1",
+      "hypotheses": "Self-similar K, finitely many homotheties S_i(x)=z_i+r_i x, 0<r_i<1, B centred at origin.",
+      "statement": "K subset B/2, S_i(2 closed B) subset B, and these closed enlarged balls are pairwise disjoint.",
+      "lean_hypotheses": "R>0; finitely many homotheties with 0<ratio<1; compact nonempty invariant K. Geometry S R 2 means literal closed radius 2R images and K in OPEN radius R/2.",
+      "coverage": "definition",
+      "references": [
+        {
+          "declaration": "PalomarHarmonic.Geometry",
+          "file": "Proofs/PalomarStatementDefinitions.lean",
+          "line": 75
+        },
+        {
+          "declaration": "PalomarHarmonic.ApproximationData",
+          "file": "Proofs/PalomarGeometricDefinitions.lean",
+          "line": 25
+        },
+        {
+          "declaration": "PalomarHarmonic.Proofs.theorem_1_3",
+          "file": "Proofs/PalomarGeometricResultProofs.lean",
+          "line": 45
+        }
+      ]
+    },
+    {
+      "id": "eq:local-dimension",
+      "section": "2",
+      "source_lines": [
+        157,
+        160
+      ],
+      "equation": "2.1",
+      "hypotheses": "Nonzero finite Borel measure nu on R^d; natural logarithms.",
+      "statement": "Upper Hausdorff dimension(nu)=essential supremum with respect to nu of liminf_{r->0} log nu(B(y,r))/log r.",
+      "lean_hypotheses": "Any nonzero finite Borel measure on a second-countable metric space, hence Euclidean space; signed EReal liminf as r tends to zero through positive reals.",
+      "coverage": "theorem",
+      "references": [
+        {
+          "declaration": "HarmonicMeasure.upperHausdorffDim_eq_essSup_signed_liminf",
+          "file": "Proofs/SignedLocalDimensionFormula.lean",
+          "line": 76
+        },
+        {
+          "declaration": "HarmonicMeasure.signedLowerLocalDimension_nonneg",
+          "file": "Proofs/SignedLocalDimensionFormula.lean",
+          "line": 53
+        }
+      ]
+    },
+    {
+      "id": "eq:mark",
+      "section": "2",
+      "source_lines": [
+        196,
+        200
+      ],
+      "equation": "2.2",
+      "hypotheses": "Hypotheses of Lemma 2.2, fixed y in F and z in R^d; evaluate at y+sqrt(2)*rho*z.",
+      "statement": "f<=C_y,z*rho^(-delta), v<=C_y,z*rho^(2-delta), g<=C_y,z*rho^(1-delta) for small rho.",
+      "lean_hypotheses": "d>=3, finite actual source mu with potential<=1 everywhere and potential(y)=1; d-1<s<d; sufficiently-small-radius mu(ball y r)<=C*r^s.",
+      "coverage": "theorem",
+      "references": [
+        {
+          "declaration": "HarmonicMeasure.Heat.actual_mark_rates",
+          "file": "Proofs/HeatMarkRates.lean",
+          "line": 96
+        }
+      ]
+    },
+    {
+      "id": "eq:parab-entropy",
+      "section": "3",
+      "source_lines": [
+        218,
+        221
+      ],
+      "equation": "3.1",
+      "hypotheses": "Section 2 compact nonpolar K heat setup and fixed nonnegative smooth compactly supported psi.",
+      "statement": "(1/2) integral psi W <= integral psi f log f + o(ell).",
+      "lean_hypotheses": "d>=3; compact K with positive actual Newtonian capacity; nonnegative smooth compactly supported psi; actual canonical capacitary charge e_K and heat time rho^2.",
+      "coverage": "theorem",
+      "references": [
+        {
+          "declaration": "HarmonicMeasure.Heat.canonical_capacitary_paraboloid_entropy",
+          "file": "Proofs/CapacitaryParaboloidEntropy.lean",
+          "line": 39
+        }
+      ]
+    },
+    {
+      "id": "eq:parea",
+      "section": "3",
+      "source_lines": [
+        246,
+        249
+      ],
+      "equation": "3.2",
+      "hypotheses": "alpha>0; contact set S_alpha and defect E_alpha as in proof of Lemma 3.1.",
+      "statement": "Integral psi E_alpha <= alpha^(-1) integral psi f + O_psi,M(alpha^(-3/2)+alpha^(-2)).",
+      "lean_hypotheses": "d>=3; compact nonpolar K; nonnegative smooth compactly supported psi; t>0, alpha>0.",
+      "coverage": "theorem",
+      "references": [
+        {
+          "declaration": "HarmonicMeasure.Heat.canonical_capacitary_paraboloid_area_budget",
+          "file": "Proofs/CapacitaryParaboloidBudget.lean",
+          "line": 58
+        }
+      ]
+    },
+    {
+      "id": "eq:opening",
+      "section": "3",
+      "source_lines": [
+        251,
+        255
+      ],
+      "equation": "3.3",
+      "hypotheses": "L=max(1,lambda_max(H),W/2), fixed heat time while upper opening cutoff T tends to infinity.",
+      "statement": "Integral psi [L-1+integral_L^infinity (1-det(I-H/alpha)-f/alpha) dalpha] <= integral psi f log L+O(1); error independent of heat time.",
+      "lean_hypotheses": "d>=3; compact positive-capacity K; nonnegative smooth compactly supported psi; every t>0; actual canonical capacitary heat vacancy.",
+      "coverage": "theorem",
+      "references": [
+        {
+          "declaration": "HarmonicMeasure.Heat.canonical_capacitary_improper_opening",
+          "file": "Proofs/CapacitaryImproperOpening.lean",
+          "line": 19
+        }
+      ]
+    },
+    {
+      "id": "eq:openingentropy",
+      "section": "3",
+      "source_lines": [
+        264,
+        267
+      ],
+      "equation": "3.4",
+      "hypotheses": "M_psi=integral psi f>0 and psi is nonzero.",
+      "statement": "Integral psi f log L <= integral psi f log f + M_psi log((integral psi L)/M_psi).",
+      "lean_hypotheses": "General measure mu; psi>=0; F,L strictly positive; all four displayed weighted integrands integrable; positive M=integral psi F and positive Y=integral psi L. The actual compact heat application proves positivity/continuity/integrability from canonical source data.",
+      "coverage": "theorem",
+      "references": [
+        {
+          "declaration": "HarmonicMeasure.Analytic.integral_entropy_jensen",
+          "file": "Proofs/EntropyVariational.lean",
+          "line": 52
+        },
+        {
+          "declaration": "HarmonicMeasure.Heat.canonical_capacitary_entropy_correction",
+          "file": "Proofs/CapacitaryEntropyJensen.lean",
+          "line": 18
+        }
+      ]
+    },
+    {
+      "id": "eq:prefix",
+      "section": "4",
+      "source_lines": [
+        312,
+        316
+      ],
+      "equation": "4.1",
+      "hypotheses": "Assumptions of Lemma 4.1, any finite word w and Borel A subset K.",
+      "statement": "(1-epsilon_L)mu(A)<=mu(S_w A)/p_w<=(1+epsilon_L)mu(A).",
+      "lean_hypotheses": "d>=3; finite homothety IFS with literal enlarged closed L-ball images pairwise disjoint and inside open unit ball, K in half-ball, positive capacity; L>=L0(d); every word and Borel A subset K.",
+      "coverage": "theorem",
+      "references": [
+        {
+          "declaration": "HarmonicMeasure.Heat.exists_geometric_quantitative_prefix_comparison",
+          "file": "Proofs/GeometricQuantitativePrefix.lean",
+          "line": 58
+        },
+        {
+          "declaration": "PalomarHarmonic.Proofs.lemma_4_1",
+          "file": "Proofs/PalomarGeometricResultProofs.lean",
+          "line": 128
+        }
+      ]
+    },
+    {
+      "id": "eq:mean-curvature",
+      "section": "4",
+      "source_lines": [
+        357,
+        360
+      ],
+      "equation": "4.2",
+      "hypotheses": "Exact dimension s>d-1; normalised equilibrium mu; gamma_rho has density psi W/integral psi W.",
+      "statement": "liminf integral h dgamma_rho >= (s-q-1)/(s-q) = xi = (s-d+1)/(s-d+2).",
+      "lean_hypotheses": "Actual normalized minimizing equilibrium law; exact dimension s>d-1; 0<=psi<=1 smooth compact test equal to one near K; genuine cylinder lower bounds are supplied by the actual prefix theorem. Weight Z=integral psi W is positive for small rho.",
+      "coverage": "consequence",
+      "note": "Heat asymptotics and the lower bound along convergent first-moment subsequences give the application. The paper's all-scale filter liminf has no separate declaration.",
+      "references": [
+        {
+          "declaration": "HarmonicMeasure.Heat.coded_heat_dimension",
+          "file": "Proofs/CodedHeatDimension.lean",
+          "line": 19
+        },
+        {
+          "declaration": "HarmonicMeasure.Heat.weighted_curvature_identity_ae",
+          "file": "Proofs/CodedCriticalIdentity.lean",
+          "line": 18
+        },
+        {
+          "declaration": "HarmonicMeasure.Reduction.actual_curvature_law_mean_comparison",
+          "file": "Proofs/HarmonicMeasure/Reduction/CurvatureMean.lean",
+          "line": 69
+        },
+        {
+          "declaration": "HarmonicMeasure.Reduction.mean_lower_of_raw_comparison",
+          "file": "Proofs/HarmonicMeasure/Reduction/WeightedScale.lean",
+          "line": 35
+        }
+      ]
+    },
+    {
+      "id": "eq:scalar-endpoint",
+      "section": "5",
+      "source_lines": [
+        410,
+        416
+      ],
+      "equation": "5.1",
+      "hypotheses": "m>=2; G has the Section 5 regularity and monotonicity properties; 0<t<=2 and h*t>=-m.",
+      "statement": "Defines R_m^G(h,t) by the displayed endpoint-plus-integral expression.",
+      "lean_hypotheses": "m>=2; IsWeight G is the manuscript nonnegative Lipschitz piecewise-C1 class with zG nondecreasing; admissible 0<t<=2 and h*t>=-m.",
+      "coverage": "definition",
+      "references": [
+        {
+          "declaration": "HarmonicMeasure.Relaxation.endpoint",
+          "file": "Proofs/HarmonicMeasure/Relaxation/Defs.lean",
+          "line": 44
+        },
+        {
+          "declaration": "PalomarHarmonic.endpoint",
+          "file": "Proofs/PalomarStatementDefinitions.lean",
+          "line": 99
+        }
+      ]
+    },
+    {
+      "id": "eq:assumball",
+      "section": "5",
+      "source_lines": [
+        421,
+        423
+      ],
+      "equation": "5.2",
+      "hypotheses": "B_0 Borel, at most linear growth.",
+      "statement": "R_m(h,t)>=B_0(h) and R_m,epsilon(h,t)>=-C(1+abs h) for every admissible pair and all sufficiently small epsilon, uniformly.",
+      "lean_hypotheses": "B0 Borel with at most linear growth in the full Proposition5.1 wrapper. Continuous minorants form the separately defined scalar optimization class. The same growth/cutoff constant is chosen before all admissible h,t and all sufficiently small epsilon.",
+      "coverage": "definition",
+      "references": [
+        {
+          "declaration": "HarmonicMeasure.Relaxation.IsMinorant",
+          "file": "Proofs/HarmonicMeasure/Relaxation/Defs.lean",
+          "line": 56
+        },
+        {
+          "declaration": "HarmonicMeasure.Relaxation.uniform_cutoff_lower",
+          "file": "Proofs/HarmonicMeasure/Relaxation/Cutoff.lean",
+          "line": 62
+        },
+        {
+          "declaration": "HarmonicMeasure.Annular.canonical_paper_borel_minorant",
+          "file": "Proofs/CanonicalPaperBallMinorant.lean",
+          "line": 27
+        }
+      ]
+    },
+    {
+      "id": "eq:ebudget",
+      "section": "5",
+      "source_lines": [
+        462,
+        464
+      ],
+      "equation": "5.3",
+      "hypotheses": "Fixed rho,epsilon; F_epsilon as defined in the proof of Proposition 5.1; G and psi fixed.",
+      "statement": "Integral psi(y) integral_0^1 (partial_r F_epsilon)_ac dr dy <= C_K, with bound independent of rho and epsilon.",
+      "lean_hypotheses": "Actual C-infinity positive bounded strictly subharmonic v; continuous nonnegative compactly supported psi; IsWeight G and epsilon>0. For the heat application the bound P on v is uniform in rho.",
+      "coverage": "theorem",
+      "references": [
+        {
+          "declaration": "HarmonicMeasure.Contact.actual_spatial_radialEnvelope_iterated_budget",
+          "file": "Proofs/ActualSpatialEnvelopeBudget.lean",
+          "line": 65
+        },
+        {
+          "declaration": "HarmonicMeasure.Contact.actual_radialEnvelope_full_radius_budget",
+          "file": "Proofs/RadialEnvelopeFullBudget.lean",
+          "line": 75
+        }
+      ]
+    },
+    {
+      "id": "eq:j",
+      "section": "5",
+      "source_lines": [
+        468,
+        471
+      ],
+      "equation": "5.4",
+      "hypotheses": "At smooth contact branches; dr=(v/g) dz at fixed x; J and M the Jacobian polynomials.",
+      "statement": "j=-J*G_epsilon/z^2+M*G_epsilon/z+G_epsilon_prime*(J/z+M-J).",
+      "lean_hypotheses": "Smooth positive strictly subharmonic v; interior contact pairs and actual Jacobian/tangential mixed cofactor; IsWeight G, epsilon>0.",
+      "coverage": "definition",
+      "references": [
+        {
+          "declaration": "HarmonicMeasure.Contact.radialIntegrand",
+          "file": "Proofs/HarmonicMeasure/CofactorComparison.lean",
+          "line": 55
+        },
+        {
+          "declaration": "HarmonicMeasure.Contact.literalActualRadialIntegrand",
+          "file": "Proofs/ActualLiteralRadialBudget.lean",
+          "line": 17
+        },
+        {
+          "declaration": "HarmonicMeasure.Contact.actual_radialDerivative_contact_identity_ae",
+          "file": "Proofs/ActualRadialCoordinates.lean",
+          "line": 104
+        }
+      ]
+    },
+    {
+      "id": "eq:source",
+      "section": "5",
+      "source_lines": [
+        475,
+        477
+      ],
+      "equation": "5.5",
+      "hypotheses": "X=min(2,r_*(x)*g/v,g/v); cutoff transition far from K.",
+      "statement": "Integral psi W integral_0^X j(z) dz <= O_K,epsilon(1).",
+      "lean_hypotheses": "Actual v positive smooth strictly subharmonic and bounded by fixed P; a fixed far transition cutoff; fixed epsilon in (0,1); transition lower bounds v>=a>0,g>=b>0 and upper g<=M,||H||<=H independent of small rho.",
+      "coverage": "consequence",
+      "note": "Specialise the integral budget using the exterior transition estimates proved for the canonical heat family.",
+      "references": [
+        {
+          "declaration": "HarmonicMeasure.Contact.actual_literal_weighted_j_upper_budget",
+          "file": "Proofs/ActualLiteralRadialBudget.lean",
+          "line": 47
+        },
+        {
+          "declaration": "HarmonicMeasure.Annular.actual_root_borel_minorant_numerator_upper",
+          "file": "Proofs/ActualRootMinorantBudget.lean",
+          "line": 33
+        }
+      ]
+    },
+    {
+      "id": "eq:axial",
+      "section": "5",
+      "source_lines": [
+        490,
+        496
+      ],
+      "equation": "5.6",
+      "hypotheses": "C_m(z)=(1+h*z/m)^m; L=G_epsilon or G, admissible endpoint.",
+      "statement": "Alternative integral formula for R_m^L; its bracket reduces to h*(1-(1-1/m)*h)*(1+h*z/m)^(m-1).",
+      "lean_hypotheses": "m>=1 (therefore manuscript m>=2); every admissible t>0; L=G_epsilon with the actual Lipschitz cutoff for the integral identity; the endpoint/primitive representation itself is an ordinary identity for any L.",
+      "coverage": "consequence",
+      "note": "Expand the bracket in the proved primitive identity and apply the cutoff integration-by-parts formula.",
+      "references": [
+        {
+          "declaration": "HarmonicMeasure.Contact.axialKernel",
+          "file": "Proofs/HarmonicMeasure/AxialIdentity.lean",
+          "line": 29
+        },
+        {
+          "declaration": "HarmonicMeasure.Contact.axial_radial_identity",
+          "file": "Proofs/HarmonicMeasure/AxialIdentity.lean",
+          "line": 54
+        },
+        {
+          "declaration": "HarmonicMeasure.Contact.endpoint_eq_axialPrimitive",
+          "file": "Proofs/HarmonicMeasure/AxialCutoff.lean",
+          "line": 22
+        },
+        {
+          "declaration": "HarmonicMeasure.Contact.axial_integral_identity_literal_cutoff",
+          "file": "Proofs/HarmonicMeasure/AxialCutoff.lean",
+          "line": 136
+        }
+      ]
+    },
+    {
+      "id": "eq:dimension-test",
+      "section": "6",
+      "source_lines": [
+        515,
+        517
+      ],
+      "equation": "6.1",
+      "hypotheses": "B_0 convex and nondecreasing and satisfies both Proposition 5.1 assumptions.",
+      "statement": "B_0(xi)<=0.",
+      "lean_hypotheses": "The source assumes an admissible linearly bounded B0 convex and nondecreasing and xi=(s-d+1)/(s-d+2). Actual limit-law construction has finite first moment and every continuous-minorant integral<=0.",
+      "coverage": "partial",
+      "note": "The formal proof treats the exponential minorant via its supporting affine functions. The general convex, nondecreasing case is a Jensen corollary.",
+      "references": [
+        {
+          "declaration": "HarmonicMeasure.Reduction.exists_limit_law_of_analytic_prerequisites",
+          "file": "Proofs/HarmonicMeasure/Reduction/GeometricScalarReduction.lean",
+          "line": 75
+        },
+        {
+          "declaration": "HarmonicMeasure.Relaxation.feasible_exponential_inequality",
+          "file": "Proofs/HarmonicMeasure/Relaxation/ExpSharp.lean",
+          "line": 117
+        }
+      ]
+    },
+    {
+      "id": "eq:exp",
+      "section": "6",
+      "source_lines": [
+        523,
+        526
+      ],
+      "equation": "6.2",
+      "hypotheses": "G(z)=a+exp(-z), a=exp(-2), c=1+a, Gamma=zG, A=Gamma_prime/z; C_* either C_m or exp(hz).",
+      "statement": "R_*(h,t)=c*h-a+C_*(t)*A(t)+integral_0^t (h*C_*-C_*_prime)*A dz.",
+      "lean_hypotheses": "m>=2; G(z)=exp(-2)+exp(-z), c=1+exp(-2); source t>0 admissible.",
+      "coverage": "partial",
+      "note": "The integration-by-parts identity is proved for the finite polynomial family. The optional exponential comparison has no separate identity.",
+      "references": [
+        {
+          "declaration": "HarmonicMeasure.Relaxation.exponential_endpoint_identity",
+          "file": "Proofs/HarmonicMeasure/Relaxation/ExpCorrection.lean",
+          "line": 14
+        },
+        {
+          "declaration": "HarmonicMeasure.Relaxation.comparison_kernel_hasDerivAt",
+          "file": "Proofs/HarmonicMeasure/Relaxation/Smooth.lean",
+          "line": 17
+        },
+        {
+          "declaration": "HarmonicMeasure.Relaxation.uniform_cutoff_lower",
+          "file": "Proofs/HarmonicMeasure/Relaxation/Cutoff.lean",
+          "line": 62
+        }
+      ]
+    },
+    {
+      "id": "eq:expbound",
+      "section": "6",
+      "source_lines": [
+        534,
+        536
+      ],
+      "equation": "6.3",
+      "hypotheses": "All admissible endpoints for exponential weight.",
+      "statement": "R_m(h,t)>=B_0(h)=(1+a)h-a+(2a/m)*h_+^2/(1+h_+), h_+=max(h,0).",
+      "lean_hypotheses": "m>=2, 0<t<=2, h*t>=-m; actual exponential weight.",
+      "coverage": "theorem",
+      "references": [
+        {
+          "declaration": "HarmonicMeasure.Relaxation.exponential_strong_lower",
+          "file": "Proofs/HarmonicMeasure/Relaxation/ExpCorrection.lean",
+          "line": 120
+        },
+        {
+          "declaration": "HarmonicMeasure.Relaxation.exponentialMinorant_isMinorant",
+          "file": "Proofs/HarmonicMeasure/Relaxation/ExpSharp.lean",
+          "line": 53
+        }
+      ]
+    },
+    {
+      "id": "eq:dimension-ratio",
+      "section": "6",
+      "source_lines": [
+        546,
+        548
+      ],
+      "equation": "6.4",
+      "hypotheses": "xi=(s-d+1)/(s-d+2)>0; exponential minorant.",
+      "statement": "(1+a)xi-a+(2a/m)*xi^2/(1+xi)<=0.",
+      "lean_hypotheses": "m>=2; u>=0 feasible for the actual probability/finite-first-moment/all-minorant relaxation; xi=u/(1+u). For geometry u=s-d+1, so xi is exactly the source ratio.",
+      "coverage": "consequence",
+      "note": "Apply the quadratic inequality for feasible scalar laws to the law obtained by the geometric reduction.",
+      "references": [
+        {
+          "declaration": "HarmonicMeasure.Relaxation.feasible_exponential_inequality",
+          "file": "Proofs/HarmonicMeasure/Relaxation/ExpSharp.lean",
+          "line": 117
+        },
+        {
+          "declaration": "HarmonicMeasure.Reduction.scalar_feasible_of_analytic_prerequisites",
+          "file": "Proofs/HarmonicMeasure/Reduction/GeometricScalarReduction.lean",
+          "line": 149
+        }
+      ]
+    },
+    {
+      "id": "eq:pol",
+      "section": "6",
+      "source_lines": [
+        557,
+        560
+      ],
+      "equation": "6.5",
+      "hypotheses": "m=2; p=h*t>=-2; L=G or G_epsilon; g_0=L(t), J_i=integral_0^1 w^i L(tw) dw.",
+      "statement": "t R_2^L(h,t)=(1+p/2)^2*(1-t+p)*g_0+(p*(2t-p)/2)*(J_0+p*J_1/2).",
+      "lean_hypotheses": "m=2; p=h*t; source t>0 admissible and p>=-2. The identity itself in Cubic assumes only t!=0 and uses exactly Scalar.weight.",
+      "coverage": "partial",
+      "note": "The selected piecewise weight, its integral moments, the cubic and its t = 0 extension are proved. The analogous identity for arbitrary weights and cutoffs is outside this calculation.",
+      "references": [
+        {
+          "declaration": "HarmonicMeasure.Relaxation.cubic_endpoint_identity",
+          "file": "Proofs/HarmonicMeasure/Relaxation/Cubic.lean",
+          "line": 42
+        },
+        {
+          "declaration": "HarmonicMeasure.Scalar.moment0",
+          "file": "Proofs/HarmonicMeasure/ScalarMoments.lean",
+          "line": 35
+        },
+        {
+          "declaration": "HarmonicMeasure.Scalar.moment0_closed",
+          "file": "Proofs/HarmonicMeasure/ScalarMoments.lean",
+          "line": 177
+        }
+      ]
+    },
+    {
+      "id": "eq:caprich",
+      "section": "7",
+      "source_lines": [
+        655,
+        658
+      ],
+      "equation": "7.1",
+      "hypotheses": "d>=3, q<t<s<alpha, sigma=mu|F/mu(F) Frostman, fixed E,F,s,d and n large; base-two logs.",
+      "statement": "On a Borel subset of F of sigma-mass 1-o(1), sum_{j=n}^{C_0 n} 2^(qj) cap(E intersect closed B(x,2^(-j))) >= c*n/(log n)^3.",
+      "lean_hypotheses": "d>=3; sigma probability carried by F subset measurable E and unit ball; all-radius Frostman upper bound C*r^s; q=d-2<t<s; integer C0 with (s-t)*C0>d+2. The original source obtains sigma=cond(mu,F) from positive compact uniform growth.",
+      "coverage": "theorem",
+      "references": [
+        {
+          "declaration": "HarmonicMeasure.Approximation.exists_borel_capacity_rich_sets_mass_one",
+          "file": "Proofs/HarmonicMeasure/DyadicCapacityRichMass.lean",
+          "line": 32
+        },
+        {
+          "declaration": "HarmonicMeasure.Approximation.exists_compact_normalized_source_growth",
+          "file": "Proofs/HarmonicMeasure/SourceGrowthData.lean",
+          "line": 19
+        }
+      ]
+    },
+    {
+      "id": "eq:buffer",
+      "section": "7",
+      "source_lines": [
+        670,
+        672
+      ],
+      "equation": "7.2",
+      "hypotheses": "Nested sets U_l,V_l,W_l from capacity-sum radius bands, h_l smallest band radius, w_n as defined.",
+      "statement": "dist(complement(W_l),V_l)>=(2^(c*w_n)-1)*h_l.",
+      "lean_hypotheses": "d>=3; compact E; positive band/count parameters; actual capacity-sum threshold 10*N*w with w>=capacityWeightBound(d); probability sigma.",
+      "coverage": "theorem",
+      "references": [
+        {
+          "declaration": "HarmonicMeasure.Approximation.exists_physical_capacity_band_buffers",
+          "file": "Proofs/HarmonicMeasure/PhysicalCapacityBuffers.lean",
+          "line": 18
+        },
+        {
+          "declaration": "HarmonicMeasure.Approximation.exists_source_certified_buffers",
+          "file": "Proofs/HarmonicMeasure/SourceCertifiedBuffers.lean",
+          "line": 60
+        }
+      ]
+    },
+    {
+      "id": "eq:coarse-oscillation",
+      "section": "7",
+      "source_lines": [
+        678,
+        681
+      ],
+      "equation": "7.3",
+      "hypotheses": "Brownian path first hitting E at T, first entering its closed k-neighbourhood at tau_n, k=2^(-sqrt n); H_F={T finite, X_T in F}.",
+      "statement": "There is delta_n->0 so slowly that k=o(delta_n) and P(H_F intersect {sup_{tau_n<=u<=T} norm(X_u-X_T)>delta_n/2})=o(1).",
+      "lean_hypotheses": "d>=1; closed E; any F; actual Brownian path mixture from normalized surrounding radius2 sphere; literal coarseMesh=2^(-sqrt(n)).",
+      "coverage": "theorem",
+      "references": [
+        {
+          "declaration": "HarmonicMeasure.Approximation.exists_brownian_coarse_oscillation_delta",
+          "file": "Proofs/HarmonicMeasure/BrownianCoarseOscillation.lean",
+          "line": 27
+        }
+      ]
+    },
+    {
+      "id": "eq:energytail",
+      "section": "7",
+      "source_lines": [
+        698,
+        701
+      ],
+      "equation": "7.4",
+      "hypotheses": "pi_i assigned normalised equilibrium masses, mesh m_i<=k, r_i=m_i/L_n, T(k)=small-distance energy tail.",
+      "statement": "sum pi_i^2*m_i^(-q)<=C*T(k); sum pi_i^2*r_i^(-q)<=C*L_n^q*T(k)=o(1).",
+      "lean_hypotheses": "Actual pairwise-disjoint measurable assignment cells C_i contained in closedBall(z_i,m_i), m_i<=k; finite positive assigned mass a; normalized pi_i=mu(C_i)/a; r_i=m_i/L; q=d-2>0; finite actual source energy.",
+      "coverage": "consequence",
+      "note": "The two finite inequalities and the choice of a slowly increasing L_n yield the stated little-o estimate.",
+      "references": [
+        {
+          "declaration": "HarmonicMeasure.Potential.normalized_assignment_energy_tail_bound",
+          "file": "Proofs/HarmonicMeasure/EnergyAssignment.lean",
+          "line": 86
+        },
+        {
+          "declaration": "HarmonicMeasure.SelfSimilar.SimilaritySystem.cellEnergyRatio_bound",
+          "file": "Proofs/HarmonicMeasure/CellMeshEnergy.lean",
+          "line": 21
+        },
+        {
+          "declaration": "HarmonicMeasure.Potential.localRieszEnergy_tendsto_zero",
+          "file": "Proofs/HarmonicMeasure/EnergyTail.lean",
+          "line": 63
+        },
+        {
+          "declaration": "HarmonicMeasure.Approximation.exists_finite_mesh_capacitary_approximation",
+          "file": "Proofs/HarmonicMeasure/FiniteMeshEnergyConvergence.lean",
+          "line": 20
+        }
+      ]
+    },
+    {
+      "id": "eq:econv",
+      "section": "7",
+      "source_lines": [
+        712,
+        715
+      ],
+      "equation": "7.5",
+      "hypotheses": "Full Section 7 construction, finite energy trial Bernoulli beta_n, gamma_n=o(1), K_n in k-neighbourhood of E.",
+      "statement": "cap(K_n)->cap(E), mu_K_n converges weakly to mu_E, e_K_n converges weakly to e_E.",
+      "lean_hypotheses": "Normalized compact nonpolar E; actual finite-mesh assignment Q_n and k_n->0; positive assigned masses tending1. The constructed slow L/trial Bernoulli laws supply nonpolarity and energy limsup; the conditional convergence theorem lists these exact energy inputs.",
+      "coverage": "theorem",
+      "references": [
+        {
+          "declaration": "HarmonicMeasure.Approximation.finite_mesh_capacitary_convergence",
+          "file": "Proofs/HarmonicMeasure/FiniteMeshCapacitaryConvergence.lean",
+          "line": 22
+        },
+        {
+          "declaration": "HarmonicMeasure.Approximation.exists_finite_mesh_capacitary_approximation",
+          "file": "Proofs/HarmonicMeasure/FiniteMeshEnergyConvergence.lean",
+          "line": 20
+        }
+      ]
+    },
+    {
+      "id": "eq:entquot",
+      "section": "7",
+      "source_lines": [
+        773,
+        775
+      ],
+      "equation": "7.6",
+      "hypotheses": "Full Section 7 construction and hitting-match lemma, base-two entropy H(P), mean log contraction Lambda.",
+      "statement": "H(P)/Lambda>=s-O_F(eta)-o(1).",
+      "lean_hypotheses": "Actual probability weights P_i; nonnegative witness M_i<=P_i with total mass->M0>0 and fine unmatched mass->0; literal fine/coarse mesh bounds, bandwidth eta*N+B, slow logL/N->0 and coarse/N->0. The stochastic matching construction supplies these inputs.",
+      "coverage": "theorem",
+      "references": [
+        {
+          "declaration": "HarmonicMeasure.WitnessEntropy.first_generation_entropy_mesh_ratio_limit",
+          "file": "Proofs/FirstGenerationEntropyRatio.lean",
+          "line": 31
+        },
+        {
+          "declaration": "HarmonicMeasure.WitnessEntropy.crossEntropy_fine_witness_budget",
+          "file": "Proofs/FiniteWitnessBudget.lean",
+          "line": 20
+        }
+      ]
+    },
+    {
+      "id": "display-1",
+      "section": "1",
+      "source_lines": [
+        55,
+        58
+      ],
+      "hypotheses": "Borel measure on Euclidean space; generic definition on Borel EMetricSpace.",
+      "statement": "The upper Hausdorff dimension is the infimum of the dimensions of Borel sets of full measure.",
+      "coverage": "definition",
+      "references": [
+        {
+          "declaration": "HarmonicMeasure.upperHausdorffDim",
+          "file": "Proofs/HarmonicMeasure/MeasureDimension.lean",
+          "line": 23
+        },
+        {
+          "declaration": "HarmonicMeasure.upperHausdorffDim_eq_sInf",
+          "file": "Proofs/HarmonicMeasure/MeasureDimension.lean",
+          "line": 38
+        }
+      ]
+    },
+    {
+      "id": "display-2",
+      "section": "1",
+      "source_lines": [
+        73,
+        76
+      ],
+      "hypotheses": "Actual Brownian D; d>=3, second source branch d>=4.",
+      "statement": "D₃ < 102/49, and D_d < d − 1 + exp(−2) for d ≥ 4.",
+      "coverage": "theorem",
+      "references": [
+        {
+          "declaration": "HarmonicMeasure.Paper.main_dimension_bounds",
+          "file": "Proofs/MainDimensionTheorem.lean",
+          "line": 93
+        },
+        {
+          "declaration": "HarmonicMeasure.Paper.dimension_three_strict_bound",
+          "file": "Proofs/MainDimensionTheorem.lean",
+          "line": 58
+        },
+        {
+          "declaration": "HarmonicMeasure.Paper.dimension_strict_exp_bound",
+          "file": "Proofs/MainDimensionTheorem.lean",
+          "line": 51
+        }
+      ]
+    },
+    {
+      "id": "display-3",
+      "section": "1",
+      "source_lines": [
+        78,
+        80
+      ],
+      "hypotheses": "m>0,a>0; paper m=d-1>=3,a=exp(-2).",
+      "statement": "The coefficient t_m is the positive root of (1 + a + 2a/m)t² + t − a = 0.",
+      "coverage": "theorem",
+      "references": [
+        {
+          "declaration": "HarmonicMeasure.quadraticCoefficient",
+          "file": "Proofs/HarmonicMeasure/Algebra.lean",
+          "line": 28
+        },
+        {
+          "declaration": "HarmonicMeasure.positiveRoot",
+          "file": "Proofs/HarmonicMeasure/Algebra.lean",
+          "line": 31
+        },
+        {
+          "declaration": "HarmonicMeasure.quadratic_root_properties",
+          "file": "Proofs/HarmonicMeasure/Algebra.lean",
+          "line": 35
+        },
+        {
+          "declaration": "HarmonicMeasure.quadratic_positive_root_unique",
+          "file": "Proofs/HarmonicMeasure/Algebra.lean",
+          "line": 54
+        }
+      ]
+    },
+    {
+      "id": "display-4",
+      "section": "1",
+      "source_lines": [
+        85,
+        87
+      ],
+      "hypotheses": "d>=3,b_d=d-D_d. Upper strict inequality uses cited LVV/Wolff snowflakes.",
+      "statement": "For d ≥ 3 the dimension gap b_d lies strictly between 1 − exp(−2) and 1.",
+      "coverage": "mixed background",
+      "note": "The strict lower bound follows from the dimension theorem. The strict upper bound uses the cited snowflake examples.",
+      "references": [
+        {
+          "declaration": "HarmonicMeasure.Paper.bourgain_strict_exp_bound",
+          "file": "Proofs/MainDimensionTheorem.lean",
+          "line": 81
+        }
+      ]
+    },
+    {
+      "id": "display-5",
+      "section": "1",
+      "source_lines": [
+        104,
+        108
+      ],
+      "hypotheses": "d>=3, arbitrary compact nonpolar E; prescribed A_j>=2. One common ball before all j.",
+      "statement": "Capacity and equilibrium probability converge, and liminf s_j is at least the upper Hausdorff dimension of the limiting probability.",
+      "coverage": "theorem",
+      "references": [
+        {
+          "declaration": "HarmonicMeasure.Approximation.exists_selfSimilar_approximation",
+          "file": "Proofs/ArbitraryCompactApproximation.lean",
+          "line": 40
+        },
+        {
+          "declaration": "HarmonicMeasure.Approximation.SelfSimilarApproximation",
+          "file": "Proofs/GlobalApproximationData.lean",
+          "line": 17
+        }
+      ]
+    },
+    {
+      "id": "display-6",
+      "section": "1",
+      "source_lines": [
+        119,
+        122
+      ],
+      "hypotheses": "d>=3, compact nonpolar K, actual canonical charge, smooth compact nonnegative psi,rho>0.",
+      "statement": "Half of the localised vacancy-gradient integral is bounded by the localised entropy up to o(log(1/ρ)).",
+      "coverage": "theorem",
+      "references": [
+        {
+          "declaration": "HarmonicMeasure.Heat.canonical_capacitary_paraboloid_entropy",
+          "file": "Proofs/CapacitaryParaboloidEntropy.lean",
+          "line": 39
+        }
+      ]
+    },
+    {
+      "id": "display-7",
+      "section": "2",
+      "source_lines": [
+        151,
+        153
+      ],
+      "hypotheses": "Positive Borel measure; ENNReal energy may be infinite; Newtonian d>=3.",
+      "statement": "Newtonian energy is the product integral of Φ(x − y) against two copies of the measure.",
+      "coverage": "definition",
+      "references": [
+        {
+          "declaration": "HarmonicMeasure.Potential.newtonianEnergy",
+          "file": "Proofs/NewtonianBasic.lean",
+          "line": 139
+        },
+        {
+          "declaration": "HarmonicMeasure.Potential.weightedRieszEnergy",
+          "file": "Proofs/NewtonianBasic.lean",
+          "line": 55
+        },
+        {
+          "declaration": "HarmonicMeasure.Potential.newtonianKernel",
+          "file": "Proofs/NewtonianBasic.lean",
+          "line": 136
+        },
+        {
+          "declaration": "HarmonicMeasure.Potential.newtonianCoefficient",
+          "file": "Proofs/NewtonianBasic.lean",
+          "line": 22
+        }
+      ]
+    },
+    {
+      "id": "display-8",
+      "section": "2",
+      "source_lines": [
+        175,
+        180
+      ],
+      "hypotheses": "Actual canonical charge,t>0; actual derivative/norm jets.",
+      "statement": "For the capacitary charge the initial vacancy is 1 − Φ*μ. Heat flow defines the smooth vacancy v, its Laplacian f and the quantity W = |∇v|²/v.",
+      "coverage": "definition",
+      "references": [
+        {
+          "declaration": "PalomarHarmonic.vacancy",
+          "file": "Proofs/PalomarStatementDefinitions.lean",
+          "line": 37
+        },
+        {
+          "declaration": "PalomarHarmonic.density",
+          "file": "Proofs/PalomarStatementDefinitions.lean",
+          "line": 35
+        },
+        {
+          "declaration": "PalomarHarmonic.H",
+          "file": "Proofs/PalomarStatementDefinitions.lean",
+          "line": 41
+        },
+        {
+          "declaration": "PalomarHarmonic.W",
+          "file": "Proofs/PalomarStatementDefinitions.lean",
+          "line": 43
+        },
+        {
+          "declaration": "PalomarHarmonic.Hnn",
+          "file": "Proofs/PalomarStatementDefinitions.lean",
+          "line": 45
+        }
+      ]
+    },
+    {
+      "id": "display-9",
+      "section": "2",
+      "source_lines": [
+        186,
+        190
+      ],
+      "hypotheses": "Canonical compact charge; compact F,local exponent s=d-delta>d-1; smooth0<=psi<=1 equal1 near F,small outside mass.",
+      "statement": "The lower bounds for the normalised W and H_nn integrals are (2 − δ)μ(F) and (1 − δ)μ(F) − ε. The entropy upper bound is δμ(F) + dε.",
+      "coverage": "theorem",
+      "references": [
+        {
+          "declaration": "HarmonicMeasure.Heat.canonical_capacitary_localized_marks",
+          "file": "Proofs/CapacitaryLocalMarks.lean",
+          "line": 20
+        },
+        {
+          "declaration": "HarmonicMeasure.Heat.actual_localized_W_lower",
+          "file": "Proofs/ActualLocalizedWLower.lean",
+          "line": 19
+        },
+        {
+          "declaration": "HarmonicMeasure.Heat.actual_localized_Hnn_lower",
+          "file": "Proofs/ActualLocalizedHnnLower.lean",
+          "line": 22
+        },
+        {
+          "declaration": "HarmonicMeasure.Heat.actual_localized_density_entropy_upper",
+          "file": "Proofs/ActualDensityEntropyUpper.lean",
+          "line": 17
+        }
+      ]
+    },
+    {
+      "id": "display-10",
+      "section": "2",
+      "source_lines": [
+        202,
+        204
+      ],
+      "hypotheses": "Finite source,rho>0; measurable nonnegative tests; explicit integrability for real integrals; integrable signed tests by positive/negative parts.",
+      "statement": "Integration against the smoothed charge agrees with averaging the test at y + √2 ρZ against the charge, where Z is standard Gaussian.",
+      "coverage": "consequence",
+      "note": "The equality for nonnegative tests is proved by Gaussian pushforward. Decompose an integrable signed test into its positive and negative parts.",
+      "references": [
+        {
+          "declaration": "HarmonicMeasure.Heat.density_gaussian_representation",
+          "file": "Proofs/HeatGaussianRepresentation.lean",
+          "line": 17
+        },
+        {
+          "declaration": "HarmonicMeasure.Heat.integral_density_moving_product_nonneg",
+          "file": "Proofs/GaussianMovingTest.lean",
+          "line": 51
+        }
+      ]
+    },
+    {
+      "id": "display-11",
+      "section": "2",
+      "source_lines": [
+        206,
+        210
+      ],
+      "hypotheses": "Smooth v,eta>0,Euclidean finite dimension; divergence is actual derivative trace.",
+      "statement": "The divergence of ∇v log √(g² + η²) is f log √(g² + η²) + g² H_nn/(g² + η²).",
+      "coverage": "theorem",
+      "references": [
+        {
+          "declaration": "HarmonicMeasure.Contact.regularizedLogGradient_trace",
+          "file": "Proofs/HarmonicMeasure/RegularizedLogGradient.lean",
+          "line": 72
+        },
+        {
+          "declaration": "HarmonicMeasure.Contact.regularizedNormalSecond",
+          "file": "Proofs/HarmonicMeasure/RegularizedLogGradient.lean",
+          "line": 27
+        }
+      ]
+    },
+    {
+      "id": "display-12",
+      "section": "3",
+      "source_lines": [
+        231,
+        233
+      ],
+      "hypotheses": "Intended alpha>0; eigenvalue condition is equivalent actual quadratic-form inequality.",
+      "statement": "The contact defect is one minus the indicator of the contact set times det(I − H/α).",
+      "coverage": "definition",
+      "references": [
+        {
+          "declaration": "HarmonicMeasure.Contact.paraboloidJacobian",
+          "file": "Proofs/ParaboloidDefect.lean",
+          "line": 17
+        },
+        {
+          "declaration": "HarmonicMeasure.Contact.paraboloidDefect",
+          "file": "Proofs/ParaboloidDefect.lean",
+          "line": 20
+        },
+        {
+          "declaration": "HarmonicMeasure.Contact.paraboloidAdmissible",
+          "file": "Proofs/ParaboloidContact.lean",
+          "line": 21
+        }
+      ]
+    },
+    {
+      "id": "display-13",
+      "section": "3",
+      "source_lines": [
+        235,
+        237
+      ],
+      "hypotheses": "Positive bounded smooth v,alpha>0,sufficiently large R,finite k_R,R-k_R>0.",
+      "statement": "The integrated contact defect on the radius-R ball is bounded by the volume difference between the balls of radii R and R − k_R.",
+      "coverage": "partial",
+      "note": "The general contact-image and area estimates are proved. The finite-radius volume specialisation in this argument is outside the formal proof.",
+      "references": [
+        {
+          "declaration": "HarmonicMeasure.Contact.paraboloidMap_image_admissible",
+          "file": "Proofs/ParaboloidContact.lean",
+          "line": 60
+        },
+        {
+          "declaration": "HarmonicMeasure.Contact.paraboloid_weighted_area",
+          "file": "Proofs/ParaboloidArea.lean",
+          "line": 16
+        },
+        {
+          "declaration": "HarmonicMeasure.Heat.exteriorGradientScale",
+          "file": "Proofs/HeatExteriorVolumeLimit.lean",
+          "line": 19
+        }
+      ]
+    },
+    {
+      "id": "display-14",
+      "section": "3",
+      "source_lines": [
+        239,
+        242
+      ],
+      "hypotheses": "d>=3,compact nonpolar K,fixed t>0,M=actual capacity=charge mass; sphere area is literal volume.toSphere mass.",
+      "statement": "At infinity the gradient magnitude is asymptotic to the total charge times |x|^(1−d) divided by the unit-sphere area.",
+      "coverage": "theorem",
+      "references": [
+        {
+          "declaration": "HarmonicMeasure.Heat.canonical_capacitary_gradient_asymptotic",
+          "file": "Proofs/HeatGradientFarField.lean",
+          "line": 76
+        },
+        {
+          "declaration": "HarmonicMeasure.Heat.canonical_capacitary_gradient_norm_at_infinity",
+          "file": "Proofs/HeatGradientFarField.lean",
+          "line": 51
+        }
+      ]
+    },
+    {
+      "id": "display-15",
+      "section": "3",
+      "source_lines": [
+        259,
+        262
+      ],
+      "hypotheses": "d>0,smooth v,alpha>0,x in actual admissible set,trace f>=0. Hence I-H/alpha PSD and0<=f/alpha<=d.",
+      "statement": "AM–GM and a quadratic bound give det(I − H/α) ≤ (1 − f/(dα))^d ≤ 1 − f/α + C_d(f/α)².",
+      "coverage": "theorem",
+      "references": [
+        {
+          "declaration": "HarmonicMeasure.Contact.paraboloid_derivative_det_mean",
+          "file": "Proofs/ParaboloidDeterminant.lean",
+          "line": 39
+        },
+        {
+          "declaration": "HarmonicMeasure.Contact.paraboloid_derivative_det_quadratic",
+          "file": "Proofs/ParaboloidDeterminant.lean",
+          "line": 76
+        }
+      ]
+    },
+    {
+      "id": "display-16",
+      "section": "3",
+      "source_lines": [
+        274,
+        276
+      ],
+      "hypotheses": "m=d-1>0,0<u<1.",
+      "statement": "The constants are A = (1 + u/m)^m, C = (m + 1)(A − 1)/m and θ = (1 − u)A.",
+      "coverage": "definition",
+      "references": [
+        {
+          "declaration": "HarmonicMeasure.Paper.refinedOpeningA",
+          "file": "Proofs/RefinedParaboloidConstants.lean",
+          "line": 18
+        },
+        {
+          "declaration": "HarmonicMeasure.Paper.refinedOpeningC",
+          "file": "Proofs/RefinedParaboloidConstants.lean",
+          "line": 20
+        },
+        {
+          "declaration": "HarmonicMeasure.Paper.refinedOpeningTheta",
+          "file": "Proofs/RefinedParaboloidConstants.lean",
+          "line": 23
+        }
+      ]
+    },
+    {
+      "id": "display-17",
+      "section": "3",
+      "source_lines": [
+        282,
+        285
+      ],
+      "hypotheses": "Symmetric Hessian,alpha>=L>=lambda_max(H),f=traceH>=0; separate a largest eigenvalue and apply AM-GM to the remaining nonnegative factors.",
+      "statement": "Separating the largest eigenvalue λ gives the proposed upper bound (1 − λ/α)(1 + (λ − f)/(mα))^m for det(I − H/α).",
+      "coverage": "unformalised intermediate",
+      "note": "The refined determinant estimate after singling out the largest eigenvalue is a separate manuscript intermediate. The Lean proof of Proposition 3.2 uses a different dimension comparison.",
+      "references": [
+        {
+          "declaration": "HarmonicMeasure.Analytic.product_le_mean_pow",
+          "file": "Proofs/DeterminantMean.lean",
+          "line": 18
+        },
+        {
+          "declaration": "HarmonicMeasure.Contact.shifted_det_eq_product",
+          "file": "Proofs/HarmonicMeasure/MatrixComparison.lean",
+          "line": 52
+        }
+      ]
+    },
+    {
+      "id": "display-18",
+      "section": "3",
+      "source_lines": [
+        289,
+        291
+      ],
+      "hypotheses": "Section3 canonical regularized potential,cutoff,m=d-1,0<u<1,L=max(lambda,W/2),rho->0.",
+      "statement": "The integrated expression ψ(Cλ + θL) has proposed upper bound ∫ψ f log f + o(ℓ).",
+      "coverage": "unformalised intermediate",
+      "note": "The Lean proof of Proposition 3.2 proceeds from the stronger dimension bound. The intermediate integral involving λ and L is outside that proof.",
+      "references": [
+        {
+          "declaration": "HarmonicMeasure.Paper.refined_paraboloid_dimension_bound",
+          "file": "Proofs/MainDimensionTheorem.lean",
+          "line": 98
+        },
+        {
+          "declaration": "HarmonicMeasure.Paper.refinedOpening_bound_of_exp_gap",
+          "file": "Proofs/RefinedParaboloidConstants.lean",
+          "line": 112
+        }
+      ]
+    },
+    {
+      "id": "display-19",
+      "section": "4",
+      "source_lines": [
+        300,
+        302
+      ],
+      "hypotheses": "Actual probability-normalized canonical/coded minimizing law,d>=3,positive capacity,rho>0.",
+      "statement": "For the equilibrium probability, v₀ = I(μ) − Φ*μ, v is its heat regularisation at ρ², and f is the heat regularisation of μ.",
+      "coverage": "definition",
+      "references": [
+        {
+          "declaration": "HarmonicMeasure.Annular.normalizedCylinderVacancy",
+          "file": "Proofs/AnnularVacancyNormalization.lean",
+          "line": 26
+        },
+        {
+          "declaration": "HarmonicMeasure.Annular.normalizedHeatVacancy",
+          "file": "Proofs/AnnularHeatIntegrability.lean",
+          "line": 32
+        },
+        {
+          "declaration": "HarmonicMeasure.Heat.coded_root_heat_eq_canonical_normalization",
+          "file": "Proofs/CodedHeatNormalization.lean",
+          "line": 50
+        }
+      ]
+    },
+    {
+      "id": "display-20",
+      "section": "4",
+      "source_lines": [
+        323,
+        325
+      ],
+      "hypotheses": "d>=3,compact K subset closedBall0(1/2),measurable A,R>4,pole on sphere radius R. Dimension constant before K,A,R,pole.",
+      "statement": "From a distant inner sphere the hit probability of a target is c_d R_in^(−q) times its capacitary charge, with relative error O_d(1/R_in).",
+      "coverage": "theorem",
+      "references": [
+        {
+          "declaration": "HarmonicMeasure.Heat.exists_uniform_hitting_far_field_estimate",
+          "file": "Proofs/BrownianFarField.lean",
+          "line": 40
+        }
+      ]
+    },
+    {
+      "id": "display-21",
+      "section": "4",
+      "source_lines": [
+        338,
+        341
+      ],
+      "hypotheses": "Actual normalized homothetic self-similar compact nonpolar K,source separation,exactdim s>d-1,smooth cutoff equal1 near K. Ball2-in-carrier is an explicit no-loss representation condition.",
+      "statement": "The normalised gradient integral tends to s − q, and the lower limit of the normalised normal Hessian integral is at least s − q − 1.",
+      "coverage": "theorem",
+      "references": [
+        {
+          "declaration": "HarmonicMeasure.Heat.canonical_paper_heat_dimension",
+          "file": "Proofs/CanonicalPaperHeatDimension.lean",
+          "line": 26
+        }
+      ]
+    },
+    {
+      "id": "display-22",
+      "section": "4",
+      "source_lines": [
+        345,
+        347
+      ],
+      "hypotheses": "rho>0,finite compact charge with potential<=1; divide by positive capacity for probability normalization;y,z arbitrary.",
+      "statement": "The shifted vacancy is bounded below by c ρ^(−q) exp(−C(1 + |z|)²) times the mass of B(y,ρ).",
+      "coverage": "consequence",
+      "note": "Collect powers of ρ and numerical factors in the explicit Gaussian lower bound to obtain the constants c and C.",
+      "references": [
+        {
+          "declaration": "HarmonicMeasure.Heat.vacancy_lower_on_moving_ball",
+          "file": "Proofs/HeatBallLower.lean",
+          "line": 88
+        },
+        {
+          "declaration": "HarmonicMeasure.Heat.coded_root_heat_eq_canonical_normalization",
+          "file": "Proofs/CodedHeatNormalization.lean",
+          "line": 50
+        }
+      ]
+    },
+    {
+      "id": "display-23",
+      "section": "4",
+      "source_lines": [
+        352,
+        355
+      ],
+      "hypotheses": "Positive finite integral psi*W and integrable weighted profile; s>d-1 gives eventual positive normalizer.",
+      "statement": "The spatial weight is the probability proportional to ψW dx, and the curvature threshold is ξ = (s − d + 1)/(s − d + 2).",
+      "coverage": "definition",
+      "references": [
+        {
+          "declaration": "HarmonicMeasure.Reduction.normalizedWeightMeasure",
+          "file": "Proofs/HarmonicMeasure/Reduction/WeightedLaw.lean",
+          "line": 29
+        },
+        {
+          "declaration": "HarmonicMeasure.Reduction.weightedLaw",
+          "file": "Proofs/HarmonicMeasure/Reduction/WeightedLaw.lean",
+          "line": 32
+        },
+        {
+          "declaration": "PalomarHarmonic.curvature",
+          "file": "Proofs/PalomarStatementDefinitions.lean",
+          "line": 47
+        }
+      ]
+    },
+    {
+      "id": "display-24",
+      "section": "4",
+      "source_lines": [
+        364,
+        367
+      ],
+      "hypotheses": "R_w>0,p_w>0 for intended normalization; canonical prefix theorem proves all word masses positive.",
+      "statement": "The word profile is U_w(y) = R_w^q v₀(S_w y)/p_w. Its heat time is η = ρ²/R_w².",
+      "coverage": "theorem",
+      "references": [
+        {
+          "declaration": "HarmonicMeasure.Annular.normalizedCylinderVacancy",
+          "file": "Proofs/AnnularVacancyNormalization.lean",
+          "line": 26
+        },
+        {
+          "declaration": "HarmonicMeasure.Annular.normalizedHeatVacancy",
+          "file": "Proofs/AnnularHeatIntegrability.lean",
+          "line": 32
+        },
+        {
+          "declaration": "HarmonicMeasure.Annular.actual_Uw_affine_root_identity",
+          "file": "Proofs/AnnularHeatAffine.lean",
+          "line": 29
+        },
+        {
+          "declaration": "HarmonicMeasure.Annular.actual_word_heat_affine_root_identity",
+          "file": "Proofs/AnnularHeatAffine.lean",
+          "line": 37
+        },
+        {
+          "declaration": "HarmonicMeasure.Annular.wordHeatTime",
+          "file": "Proofs/AnnularHeatTimes.lean",
+          "line": 22
+        }
+      ]
+    },
+    {
+      "id": "display-25",
+      "section": "4",
+      "source_lines": [
+        372,
+        374
+      ],
+      "hypotheses": "rho>0,beta>0,strict ancestors R_w>rho,actual open parent annulus,actual gradient threshold.",
+      "statement": "The word's good region is the image under S_w of the part of its open annulus with |∇u_(w,η)| ≥ β.",
+      "coverage": "definition",
+      "references": [
+        {
+          "declaration": "HarmonicMeasure.Annular.paperAnnularGoodRegion",
+          "file": "Proofs/SourceAnnularGoodRegion.lean",
+          "line": 89
+        },
+        {
+          "declaration": "HarmonicMeasure.Annular.actualAnnularGoodRegion",
+          "file": "Proofs/ActualAnnularGoodRegion.lean",
+          "line": 26
+        },
+        {
+          "declaration": "HarmonicMeasure.Annular.actualAnnularGoodRegion_ae_eq_paper",
+          "file": "Proofs/SourceAnnularGoodRegion.lean",
+          "line": 95
+        }
+      ]
+    },
+    {
+      "id": "display-26",
+      "section": "4",
+      "source_lines": [
+        376,
+        379
+      ],
+      "hypotheses": "d>=3,actual canonical normalized self-similar law with source geometry; any measurable compact0<=psi<=1.",
+      "statement": "First taking the upper limit as ρ tends to zero and then sending β to zero makes the normalised discarded energy vanish.",
+      "coverage": "theorem",
+      "references": [
+        {
+          "declaration": "HarmonicMeasure.Annular.canonical_paper_trimming",
+          "file": "Proofs/CanonicalPaperTrimming.lean",
+          "line": 27
+        },
+        {
+          "declaration": "HarmonicMeasure.Annular.paper_good_compl_energy_iterated_limsup",
+          "file": "Proofs/SourceAnnularGoodRegion.lean",
+          "line": 138
+        }
+      ]
+    },
+    {
+      "id": "display-27",
+      "section": "4",
+      "source_lines": [
+        390,
+        393
+      ],
+      "hypotheses": "Positive time,actual conditional word probability,nonnegative normalized word vacancy and positive weak source.",
+      "statement": "The proposed word estimates bound u_(w,η) below by the integral of P_b μ_w over η/2 ≤ b ≤ η, and its Laplacian below by P_η μ_w.",
+      "coverage": "partial",
+      "note": "The estimates used in trimming are proved by heat scaling, exterior barriers, Harnack comparison and a flux estimate. The two displayed comparisons with the word source are separate.",
+      "references": [
+        {
+          "declaration": "HarmonicMeasure.Heat.density_interval_le_vacancy",
+          "file": "Proofs/HeatBallLower.lean",
+          "line": 76
+        },
+        {
+          "declaration": "HarmonicMeasure.Annular.actual_word_heat_affine_root_identity",
+          "file": "Proofs/AnnularHeatAffine.lean",
+          "line": 37
+        },
+        {
+          "declaration": "HarmonicMeasure.Annular.actual_word_heat_positive",
+          "file": "Proofs/AnnularHeatAffine.lean",
+          "line": 55
+        }
+      ]
+    },
+    {
+      "id": "display-28",
+      "section": "4",
+      "source_lines": [
+        397,
+        400
+      ],
+      "hypotheses": "Same genuine geometry as26,compact0<=psi<=1; uniform constants before words/scales,beta before eventual rho.",
+      "statement": "The discarded energy is bounded by C(1 + ℓ)ω(β) + O(1).",
+      "coverage": "consequence",
+      "note": "Combine the local decay, word-mass rescaling, depth bounds and the bounded exterior term. The iterated limit itself is proved.",
+      "references": [
+        {
+          "declaration": "HarmonicMeasure.Annular.actual_annular_uniform_small_gradient_loss",
+          "file": "Proofs/ActualAnnularGradientLoss.lean",
+          "line": 28
+        },
+        {
+          "declaration": "HarmonicMeasure.Annular.actual_each_spatial_annular_small_gradient_loss",
+          "file": "Proofs/AnnularSpatialGradientLoss.lean",
+          "line": 29
+        },
+        {
+          "declaration": "HarmonicMeasure.Annular.actual_unit_ball_good_compl_log_budget",
+          "file": "Proofs/AnnularGoodLogBudget.lean",
+          "line": 29
+        },
+        {
+          "declaration": "HarmonicMeasure.Annular.canonical_paper_trimming",
+          "file": "Proofs/CanonicalPaperTrimming.lean",
+          "line": 27
+        }
+      ]
+    },
+    {
+      "id": "display-29",
+      "section": "5",
+      "source_lines": [
+        425,
+        428
+      ],
+      "hypotheses": "d>=3,actual canonical normalized self-similar exactdim s>d-1,full weight class,Borel B0 with linear growth/uniform cutoff bound;smooth compact psi=1 near closed unit ball.",
+      "statement": "The upper limit of the normalised integral of ψW B₀(h) is nonpositive.",
+      "coverage": "theorem",
+      "references": [
+        {
+          "declaration": "HarmonicMeasure.Annular.canonical_paper_borel_minorant",
+          "file": "Proofs/CanonicalPaperBallMinorant.lean",
+          "line": 27
+        }
+      ]
+    },
+    {
+      "id": "display-30",
+      "section": "5",
+      "source_lines": [
+        437,
+        444
+      ],
+      "hypotheses": "Positive noncritical v,adapted orthonormal frame,W>0; actual Hessian entries.",
+      "statement": "The tangential block T of H/W gives J(z) = det(I − zT) and M(z) = h₀J(z) + z uᵀcof(I − zT)u.",
+      "coverage": "definition",
+      "references": [
+        {
+          "declaration": "HarmonicMeasure.Contact.mixedJacobian",
+          "file": "Proofs/HarmonicMeasure/MatrixScalarComparison.lean",
+          "line": 26
+        },
+        {
+          "declaration": "HarmonicMeasure.Contact.cofactorQuadratic",
+          "file": "Proofs/HarmonicMeasure/CofactorComparison.lean",
+          "line": 37
+        },
+        {
+          "declaration": "HarmonicMeasure.Contact.normalizedTangentMatrix",
+          "file": "Proofs/HarmonicMeasure/ContactGeometry/AdaptedFrame.lean",
+          "line": 37
+        },
+        {
+          "declaration": "HarmonicMeasure.Contact.normalizedMixedVector",
+          "file": "Proofs/HarmonicMeasure/ContactGeometry/AdaptedFrame.lean",
+          "line": 41
+        },
+        {
+          "declaration": "HarmonicMeasure.Contact.normalizedNormalCurvature",
+          "file": "Proofs/HarmonicMeasure/ContactGeometry/AdaptedFrame.lean",
+          "line": 45
+        }
+      ]
+    },
+    {
+      "id": "display-31",
+      "section": "5",
+      "source_lines": [
+        448,
+        450
+      ],
+      "hypotheses": "Smooth positive v,strictly positive trace,r>0,actual interior contact,adapted normal basis.",
+      "statement": "On the regular branch Q_r = g, and J times the radial derivative of g equals WM.",
+      "coverage": "theorem",
+      "references": [
+        {
+          "declaration": "HarmonicMeasure.Contact.actual_ballMaximum_radius_hasDerivAt",
+          "file": "Proofs/BranchDifferential.lean",
+          "line": 30
+        },
+        {
+          "declaration": "HarmonicMeasure.Contact.exists_actual_branch_mixed_derivative",
+          "file": "Proofs/BranchDifferential.lean",
+          "line": 43
+        },
+        {
+          "declaration": "HarmonicMeasure.Contact.actual_ballMaximum_joint_ae_contDiffAt",
+          "file": "Proofs/BranchDifferential.lean",
+          "line": 106
+        }
+      ]
+    },
+    {
+      "id": "display-32",
+      "section": "5",
+      "source_lines": [
+        455,
+        458
+      ],
+      "hypotheses": "r>0,Q>0,actual right derivative,cutoff weight with constant Gamma continuation beyond2.",
+      "statement": "The radial functional has equivalent presentations using G_ε and its scaled version Γ_ε, evaluated at r Q_r⁺/Q.",
+      "coverage": "theorem",
+      "references": [
+        {
+          "declaration": "HarmonicMeasure.Contact.radialEnvelopeFunctional_gamma",
+          "file": "Proofs/RadialEnvelopeDerivative.lean",
+          "line": 23
+        },
+        {
+          "declaration": "HarmonicMeasure.Contact.radialEnvelopeFunctional",
+          "file": "Proofs/RadialEnvelopeDerivative.lean",
+          "line": 18
+        },
+        {
+          "declaration": "HarmonicMeasure.Contact.actual_radialEnvelope_lower_increment",
+          "file": "Proofs/RadialEnvelopeBudget.lean",
+          "line": 21
+        },
+        {
+          "declaration": "HarmonicMeasure.Contact.radiusRightDerivative",
+          "file": "Proofs/RadiusRightDerivative.lean",
+          "line": 20
+        },
+        {
+          "declaration": "HarmonicMeasure.Contact.fullCutoffGamma",
+          "file": "Proofs/ContinuedCutoffGamma.lean",
+          "line": 21
+        }
+      ]
+    },
+    {
+      "id": "display-33",
+      "section": "5",
+      "source_lines": [
+        483,
+        486
+      ],
+      "hypotheses": "m>=1,symmetric T,trace=-h,z>=0 before positive-definite interior endpoint; all displayed denominators positive.",
+      "statement": "The logarithmic derivative of J is bounded above by h/(1 + hz/m), the logarithmic derivative of C_m.",
+      "coverage": "consequence",
+      "note": "The spectral determinant and trace calculation proves monotonicity of J/C_m. Logarithmic differentiation gives this presentation on the positive interval.",
+      "references": [
+        {
+          "declaration": "HarmonicMeasure.Contact.shifted_det_eq_product",
+          "file": "Proofs/HarmonicMeasure/MatrixComparison.lean",
+          "line": 52
+        },
+        {
+          "declaration": "HarmonicMeasure.Contact.eigenvalue_trace",
+          "file": "Proofs/HarmonicMeasure/MatrixComparison.lean",
+          "line": 63
+        },
+        {
+          "declaration": "HarmonicMeasure.Contact.matrix_ratio_antitoneOn",
+          "file": "Proofs/HarmonicMeasure/MatrixComparison.lean",
+          "line": 69
+        }
+      ]
+    },
+    {
+      "id": "display-34",
+      "section": "5",
+      "source_lines": [
+        498,
+        500
+      ],
+      "hypotheses": "m>=1,symmetric T,trace=-h,h<=h0,0<X<=2,I-XT PSD; IsWeight G,epsilon>0.",
+      "statement": "The integral of j up to the endpoint X dominates the expectation of the endpoint functional R_(m,ε).",
+      "coverage": "theorem",
+      "references": [
+        {
+          "declaration": "HarmonicMeasure.Contact.exists_matrix_scalar_comparison",
+          "file": "Proofs/HarmonicMeasure/MatrixScalarComparison.lean",
+          "line": 43
+        }
+      ]
+    },
+    {
+      "id": "display-35",
+      "section": "5",
+      "source_lines": [
+        506,
+        509
+      ],
+      "hypotheses": "Positive bounded smooth v,trace>0,transition jet bounds,full weight,Borel linear minorant,measurable good set with H/W and physical endpoint bounds. Constants before v/good set.",
+      "statement": "An upper bound for ∫ψW B₀(h) combines a fixed cutoff term, γ∫ψW and a constant times the discarded energy.",
+      "coverage": "theorem",
+      "references": [
+        {
+          "declaration": "HarmonicMeasure.Contact.exists_actual_spatial_minorant_budget",
+          "file": "Proofs/ActualSpatialMinorantBudget.lean",
+          "line": 18
+        },
+        {
+          "declaration": "HarmonicMeasure.Contact.integral_minorant_le_source_add_good_bad_error",
+          "file": "Proofs/HarmonicMeasure/SpatialMinorantBudget.lean",
+          "line": 50
+        }
+      ]
+    },
+    {
+      "id": "display-36",
+      "section": "6",
+      "source_lines": [
+        530,
+        532
+      ],
+      "hypotheses": "m>=2,0<t<=2,h*t>=-m; hence nonnegative base throughout[0,t].",
+      "statement": "The term (h²/m)∫₀ᵗ(1 + hz/m)^(m−1)Γ′(z) dz is nonnegative.",
+      "coverage": "consequence",
+      "note": "Apply positivity of the integrand in the proved endpoint identity, together with h²/m ≥ 0.",
+      "references": [
+        {
+          "declaration": "HarmonicMeasure.Relaxation.exponential_endpoint_identity",
+          "file": "Proofs/HarmonicMeasure/Relaxation/ExpCorrection.lean",
+          "line": 14
+        },
+        {
+          "declaration": "HarmonicMeasure.Relaxation.exponential_gamma_nonnegative",
+          "file": "Proofs/HarmonicMeasure/Relaxation/Smooth.lean",
+          "line": 98
+        },
+        {
+          "declaration": "HarmonicMeasure.Relaxation.admissible_base_nonnegative",
+          "file": "Proofs/HarmonicMeasure/Relaxation/Cutoff.lean",
+          "line": 14
+        }
+      ]
+    },
+    {
+      "id": "display-37",
+      "section": "6",
+      "source_lines": [
+        539,
+        542
+      ],
+      "hypotheses": "Auxiliary comparison C_*(z)=exp(hz),t>0,G_epsilon.",
+      "statement": "Replacing the comparison polynomial by exp(hz) gives the exponential endpoint term plus the integral weighted by h(1 − h).",
+      "coverage": "partial",
+      "note": "The proof controls the cutoff for the finite polynomial directly. The separate exponential endpoint identity is optional.",
+      "references": [
+        {
+          "declaration": "HarmonicMeasure.Relaxation.endpoint",
+          "file": "Proofs/HarmonicMeasure/Relaxation/Defs.lean",
+          "line": 44
+        },
+        {
+          "declaration": "HarmonicMeasure.Relaxation.uniform_cutoff_lower",
+          "file": "Proofs/HarmonicMeasure/Relaxation/Cutoff.lean",
+          "line": 62
+        }
+      ]
+    },
+    {
+      "id": "display-38",
+      "section": "6",
+      "source_lines": [
+        550,
+        552
+      ],
+      "hypotheses": "m=d-1>=3,a=exp(-2),actual positive root; scalar feasible law or canonical dimension as appropriate.",
+      "statement": "The dimension is bounded by d − 2 + 1/(1 − t_m), strictly below d − 1 + a.",
+      "coverage": "theorem",
+      "references": [
+        {
+          "declaration": "HarmonicMeasure.Paper.dimension_finite_root_bound",
+          "file": "Proofs/MainDimensionTheorem.lean",
+          "line": 64
+        },
+        {
+          "declaration": "HarmonicMeasure.finite_bound_lt_exponential_bound",
+          "file": "Proofs/HarmonicMeasure/Algebra.lean",
+          "line": 106
+        },
+        {
+          "declaration": "HarmonicMeasure.Relaxation.value_le_root",
+          "file": "Proofs/HarmonicMeasure/Relaxation/ExpSharp.lean",
+          "line": 162
+        }
+      ]
+    },
+    {
+      "id": "display-39",
+      "section": "6",
+      "source_lines": [
+        562,
+        565
+      ],
+      "hypotheses": "Algebraic closed form for all real t,p; actual moment identification t>=0.",
+      "statement": "The cubic has ascending coefficients g₀(1 − t), g₀(2 − t) + tJ₀, g₀(5 − t)/4 + (tJ₁ − J₀)/2, and (g₀ − J₁)/4.",
+      "coverage": "theorem",
+      "references": [
+        {
+          "declaration": "HarmonicMeasure.Scalar.cubic_expansion",
+          "file": "Proofs/HarmonicMeasure/ScalarCore.lean",
+          "line": 56
+        },
+        {
+          "declaration": "HarmonicMeasure.Scalar.integralCubic_eq_cubic",
+          "file": "Proofs/HarmonicMeasure/ScalarMoments.lean",
+          "line": 199
+        }
+      ]
+    },
+    {
+      "id": "display-40",
+      "section": "6",
+      "source_lines": [
+        571,
+        573
+      ],
+      "hypotheses": "FULL0<=t<=2,UNBOUNDEDp>=-2;tau=99/500,c=329/500,T0=4/53.",
+      "statement": "P(t,p) is at least (329/500)(p − 4t/53) + Δ throughout the prescribed strip, for one Δ > 0.",
+      "coverage": "theorem",
+      "references": [
+        {
+          "declaration": "HarmonicMeasure.Scalar.cubic_certificate",
+          "file": "Proofs/HarmonicMeasure/ScalarCertificate.lean",
+          "line": 85
+        },
+        {
+          "declaration": "HarmonicMeasure.Scalar.integral_cubic_certificate",
+          "file": "Proofs/HarmonicMeasure/ScalarMoments.lean",
+          "line": 205
+        }
+      ]
+    },
+    {
+      "id": "display-41",
+      "section": "6",
+      "source_lines": [
+        584,
+        587
+      ],
+      "hypotheses": "m=2,0<t<=2,h*t>=-2; Delta>0 uniform.",
+      "statement": "R₂(h,t) is at least (329/500)(h − 4/53) + Δ/2.",
+      "coverage": "consequence",
+      "note": "Divide the checked cubic comparison by t > 0 and use t ≤ 2. A supporting affine minorant is also proved directly.",
+      "references": [
+        {
+          "declaration": "HarmonicMeasure.Relaxation.cubic_endpoint_identity",
+          "file": "Proofs/HarmonicMeasure/Relaxation/Cubic.lean",
+          "line": 42
+        },
+        {
+          "declaration": "HarmonicMeasure.Relaxation.cubic_affine_isMinorant",
+          "file": "Proofs/HarmonicMeasure/Relaxation/Cubic.lean",
+          "line": 53
+        },
+        {
+          "declaration": "HarmonicMeasure.Scalar.cubic_certificate",
+          "file": "Proofs/HarmonicMeasure/ScalarCertificate.lean",
+          "line": 85
+        }
+      ]
+    },
+    {
+      "id": "display-42",
+      "section": "6",
+      "source_lines": [
+        589,
+        591
+      ],
+      "hypotheses": "tau<t<=2,2epsilon<tau,g0=tau/t; nonnegative original weight,cutoff0..1.",
+      "statement": "The cutoff moments satisfy J₀ ≤ g₀(1 − log g₀) and J₁ ≤ g₀(1 − g₀/2).",
+      "coverage": "consequence",
+      "note": "Bound each nonnegative cutoff integrand by the uncut integrand and insert the checked moment formulas.",
+      "references": [
+        {
+          "declaration": "HarmonicMeasure.Scalar.moment0_closed",
+          "file": "Proofs/HarmonicMeasure/ScalarMoments.lean",
+          "line": 177
+        },
+        {
+          "declaration": "HarmonicMeasure.Scalar.moment1_closed",
+          "file": "Proofs/HarmonicMeasure/ScalarMoments.lean",
+          "line": 185
+        },
+        {
+          "declaration": "HarmonicMeasure.Relaxation.cutoff_integral_le",
+          "file": "Proofs/HarmonicMeasure/Relaxation/Cutoff.lean",
+          "line": 41
+        },
+        {
+          "declaration": "HarmonicMeasure.Relaxation.cutoff_le_one",
+          "file": "Proofs/HarmonicMeasure/Relaxation/Defs.lean",
+          "line": 79
+        }
+      ]
+    },
+    {
+      "id": "display-43",
+      "section": "6",
+      "source_lines": [
+        599,
+        601
+      ],
+      "hypotheses": "u>=0,actual probability with finite first moment; EVERY actual weight/minorant pair with B0 CONTINUOUS as TeX602 specifies.",
+      "statement": "Feasibility requires u/(1 + u) ≤ ∫h dν and ∫B₀(h) dν ≤ 0 for each admissible continuous minorant.",
+      "coverage": "definition",
+      "references": [
+        {
+          "declaration": "HarmonicMeasure.Relaxation.feasibleParameters",
+          "file": "Proofs/HarmonicMeasure/Relaxation/Defs.lean",
+          "line": 68
+        },
+        {
+          "declaration": "HarmonicMeasure.Relaxation.IsMinorant",
+          "file": "Proofs/HarmonicMeasure/Relaxation/Defs.lean",
+          "line": 56
+        },
+        {
+          "declaration": "HarmonicMeasure.Relaxation.value",
+          "file": "Proofs/HarmonicMeasure/Relaxation/Defs.lean",
+          "line": 75
+        },
+        {
+          "declaration": "HarmonicMeasure.Relaxation.IsMinorant.integrable",
+          "file": "Proofs/HarmonicMeasure/Relaxation/Defs.lean",
+          "line": 109
+        }
+      ]
+    },
+    {
+      "id": "display-44",
+      "section": "6",
+      "source_lines": [
+        608,
+        611
+      ],
+      "hypotheses": "m>=2,natural m->infinity,A_m=((m+1)/(m-1))^(m+1).",
+      "statement": "The scalar optimum is at least m/((m − 1)A_m − 1) and tends to exp(−2).",
+      "coverage": "theorem",
+      "references": [
+        {
+          "declaration": "HarmonicMeasure.Relaxation.lowerBound_le_value",
+          "file": "Proofs/HarmonicMeasure/Relaxation/Minorants.lean",
+          "line": 131
+        },
+        {
+          "declaration": "HarmonicMeasure.Relaxation.value_tendsto",
+          "file": "Proofs/HarmonicMeasure/Relaxation/Minorants.lean",
+          "line": 138
+        },
+        {
+          "declaration": "HarmonicMeasure.Relaxation.dimension_three_interval",
+          "file": "Proofs/HarmonicMeasure/Relaxation/Cubic.lean",
+          "line": 103
+        }
+      ]
+    },
+    {
+      "id": "display-45",
+      "section": "6",
+      "source_lines": [
+        616,
+        618
+      ],
+      "hypotheses": "m>=2,h=0 or m/(m-1),t=2 admissible; arbitrary G in this algebraic identity.",
+      "statement": "At aperture two the endpoint values at 0 and H_m are −G(2)/2 and A_m G(2)/2.",
+      "coverage": "consequence",
+      "note": "Specialise the endpoint formula at aperture two and insert the two values used in the proved cancellation.",
+      "references": [
+        {
+          "declaration": "HarmonicMeasure.Relaxation.endpoint_at_two",
+          "file": "Proofs/HarmonicMeasure/Relaxation/Defs.lean",
+          "line": 100
+        },
+        {
+          "declaration": "HarmonicMeasure.Obstruction.endpoint_at_zero",
+          "file": "Proofs/HarmonicMeasure/Obstruction.lean",
+          "line": 99
+        },
+        {
+          "declaration": "HarmonicMeasure.Obstruction.endpoint_at_high",
+          "file": "Proofs/HarmonicMeasure/Obstruction.lean",
+          "line": 103
+        }
+      ]
+    },
+    {
+      "id": "display-46",
+      "section": "7",
+      "source_lines": [
+        630,
+        633
+      ],
+      "hypotheses": "Finite compact-carried measure,s>0 below actual upperHD,F compact positive mass; paper q<s<upperHD canonical.",
+      "statement": "The restricted equilibrium law σ = μ|F/μ(F) satisfies σ(B(x,r)) ≤ C_F r^s for all centres and positive radii.",
+      "coverage": "theorem",
+      "references": [
+        {
+          "declaration": "HarmonicMeasure.Approximation.exists_compact_normalized_source_growth",
+          "file": "Proofs/HarmonicMeasure/SourceGrowthData.lean",
+          "line": 19
+        },
+        {
+          "declaration": "HarmonicMeasure.Approximation.exists_cond_global_ball_growth",
+          "file": "Proofs/HarmonicMeasure/RestrictionGrowth.lean",
+          "line": 20
+        }
+      ]
+    },
+    {
+      "id": "display-47",
+      "section": "7",
+      "source_lines": [
+        637,
+        640
+      ],
+      "hypotheses": "Finite probability alphabet,0<r_i<1; Section7 logs base2.",
+      "statement": "H(P) is the Shannon entropy of the first-generation probabilities and Λ is their mean logarithmic contraction.",
+      "coverage": "definition",
+      "references": [
+        {
+          "declaration": "HarmonicMeasure.SelfSimilar.entropyTwo",
+          "file": "Proofs/HarmonicMeasure/SelfSimilarEntropy.lean",
+          "line": 22
+        },
+        {
+          "declaration": "HarmonicMeasure.SelfSimilar.meanLogContractionTwo",
+          "file": "Proofs/HarmonicMeasure/SelfSimilarEntropy.lean",
+          "line": 24
+        },
+        {
+          "declaration": "HarmonicMeasure.SelfSimilar.entropyNatural",
+          "file": "Proofs/HarmonicMeasure/SelfSimilarEntropy.lean",
+          "line": 21
+        }
+      ]
+    },
+    {
+      "id": "display-48",
+      "section": "7",
+      "source_lines": [
+        645,
+        647
+      ],
+      "hypotheses": "Actual half-open dyadic cells; information used on nonzero/a.e. cells. Tail sequence tends to infinity so tail minimum agrees with genuine tail infimum.",
+      "statement": "a_j(x) is the information of its dyadic cell, and v_j(x) is the infimum of a_k(x) − tk over k ≥ j.",
+      "coverage": "definition",
+      "references": [
+        {
+          "declaration": "HarmonicMeasure.Approximation.dyadicInformation",
+          "file": "Proofs/HarmonicMeasure/DyadicInformation.lean",
+          "line": 18
+        },
+        {
+          "declaration": "HarmonicMeasure.Approximation.tailMinimum",
+          "file": "Proofs/HarmonicMeasure/TailMinima.lean",
+          "line": 19
+        },
+        {
+          "declaration": "HarmonicMeasure.Approximation.eventually_uniform_tailMinimum_gain",
+          "file": "Proofs/HarmonicMeasure/TailMinimumGain.lean",
+          "line": 24
+        }
+      ]
+    },
+    {
+      "id": "display-49",
+      "section": "7",
+      "source_lines": [
+        665,
+        668
+      ],
+      "hypotheses": "Genuine capacity-radius certificate,d>=3,N>0 and its spacing/capacity hypotheses; application constructs certificates from source growth.",
+      "statement": "The inner, middle and outer unions come from consecutive open sets, with outer-minus-inner mass at most 2/N.",
+      "coverage": "theorem",
+      "references": [
+        {
+          "declaration": "HarmonicMeasure.Approximation.CapacityRadiusCertificate.inner",
+          "file": "Proofs/HarmonicMeasure/CapacityRadiusCertificate.lean",
+          "line": 44
+        },
+        {
+          "declaration": "HarmonicMeasure.Approximation.CapacityRadiusCertificate.middle",
+          "file": "Proofs/HarmonicMeasure/CapacityRadiusCertificate.lean",
+          "line": 45
+        },
+        {
+          "declaration": "HarmonicMeasure.Approximation.CapacityRadiusCertificate.outer",
+          "file": "Proofs/HarmonicMeasure/CapacityRadiusCertificate.lean",
+          "line": 46
+        },
+        {
+          "declaration": "HarmonicMeasure.Approximation.CapacityRadiusCertificate.geometric_buffers",
+          "file": "Proofs/HarmonicMeasure/CapacityRadiusCertificate.lean",
+          "line": 48
+        }
+      ]
+    },
+    {
+      "id": "display-50",
+      "section": "7",
+      "source_lines": [
+        685,
+        687
+      ],
+      "hypotheses": "UNSCALED Riesz kernel norm(x-y)^(-q),q=d-2>0,finite-energy measure,k->0. Newtonian normalization c_d is fixed positive.",
+      "statement": "The local Riesz-energy tail integrates |x − y|^(−q) over pairs at distance at most 2k.",
+      "coverage": "definition",
+      "references": [
+        {
+          "declaration": "HarmonicMeasure.Potential.localRieszEnergy",
+          "file": "Proofs/HarmonicMeasure/EnergyTail.lean",
+          "line": 60
+        },
+        {
+          "declaration": "HarmonicMeasure.Potential.localRieszEnergy_tendsto_zero",
+          "file": "Proofs/HarmonicMeasure/EnergyTail.lean",
+          "line": 63
+        },
+        {
+          "declaration": "HarmonicMeasure.Potential.localNewtonianEnergy",
+          "file": "Proofs/HarmonicMeasure/EnergyTail.lean",
+          "line": 68
+        },
+        {
+          "declaration": "HarmonicMeasure.Potential.localNewtonianEnergy_tendsto_zero",
+          "file": "Proofs/HarmonicMeasure/EnergyTail.lean",
+          "line": 71
+        }
+      ]
+    },
+    {
+      "id": "display-51",
+      "section": "7",
+      "source_lines": [
+        689,
+        691
+      ],
+      "hypotheses": "Actual selected separated centres,positive nonzero meshes,L_n>=4.",
+      "statement": "The approximation maps have centres z_i and contraction ratios r_i = m_i/L_n.",
+      "coverage": "definition",
+      "references": [
+        {
+          "declaration": "HarmonicMeasure.Approximation.physicalNearestAssignment",
+          "file": "Proofs/HarmonicMeasure/PhysicalNearestAssignment.lean",
+          "line": 35
+        },
+        {
+          "declaration": "HarmonicMeasure.Approximation.meshRatio",
+          "file": "Proofs/HarmonicMeasure/MeshAffineSystems.lean",
+          "line": 17
+        },
+        {
+          "declaration": "HarmonicMeasure.Approximation.meshAffineSystem",
+          "file": "Proofs/HarmonicMeasure/MeshAffineSystems.lean",
+          "line": 55
+        }
+      ]
+    },
+    {
+      "id": "display-52",
+      "section": "7",
+      "source_lines": [
+        704,
+        706
+      ],
+      "hypotheses": "L>=2,nonnegative meshes,centre separation>=max(mesh_i,mesh_j); source points within mesh balls,target within mesh/(2L).",
+      "statement": "Separation of the two centres, less the two contracted radii, gives a uniform lower bound by a constant times |x − y|.",
+      "coverage": "theorem",
+      "references": [
+        {
+          "declaration": "HarmonicMeasure.Approximation.coupling_pair_distance_lower",
+          "file": "Proofs/HarmonicMeasure/CouplingGeometry.lean",
+          "line": 17
+        }
+      ]
+    },
+    {
+      "id": "display-53",
+      "section": "7",
+      "source_lines": [
+        723,
+        726
+      ],
+      "hypotheses": "Actual sphere02-start Brownian path law,actual hit times,fine first-piece event;b_class is LARGE band radius,not fine mesh.",
+      "statement": "The matching event requires both first hits to be finite, a trimmed source hit and a fine target hit within the stated band tolerance.",
+      "coverage": "definition",
+      "references": [
+        {
+          "declaration": "HarmonicMeasure.Heat.physicalMatchingEvent",
+          "file": "Proofs/HarmonicMeasure/PhysicalMatchingEvent.lean",
+          "line": 22
+        },
+        {
+          "declaration": "HarmonicMeasure.Heat.physicalMatchingEvent_subset_source",
+          "file": "Proofs/HarmonicMeasure/PhysicalMatchingEvent.lean",
+          "line": 29
+        },
+        {
+          "declaration": "HarmonicMeasure.Heat.physicalMatchingEvent_subset_fine",
+          "file": "Proofs/HarmonicMeasure/PhysicalMatchingEvent.lean",
+          "line": 37
+        }
+      ]
+    },
+    {
+      "id": "display-54",
+      "section": "7",
+      "source_lines": [
+        735,
+        738
+      ],
+      "hypotheses": "Finite nested radii with factor4 separation,compact obstacles in target K/inner quarter-balls,start in first ball.",
+      "statement": "The product of one-step avoidance bounds is at most the exponential of minus the sum of the capacity-weighted crossing factors.",
+      "coverage": "consequence",
+      "note": "Iterate the strong Markov recurrence and bound the resulting product by the exponential of the sum.",
+      "references": [
+        {
+          "declaration": "HarmonicMeasure.Approximation.finite_survival_le_exponential",
+          "file": "Proofs/HarmonicMeasure/FiniteAnnularCrossing.lean",
+          "line": 18
+        },
+        {
+          "declaration": "HarmonicMeasure.Heat.brownian_finite_capacity_band_crossing",
+          "file": "Proofs/HarmonicMeasure/FiniteAnnularCrossing.lean",
+          "line": 86
+        }
+      ]
+    },
+    {
+      "id": "display-55",
+      "section": "7",
+      "source_lines": [
+        744,
+        748
+      ],
+      "hypotheses": "Separated dilation pieces,L>=2,assignment probabilities sum1,finite-energy seed beta;local compact A,polar cases separate.",
+      "statement": "The diagonal energy is bounded using the largest assignment mass, giving an upper bound by C L_n^q/cap A after scaling.",
+      "coverage": "consequence",
+      "note": "Combine the diagonal and cross-energy inequalities with the finite-mass bound, then use the variational capacity estimate.",
+      "references": [
+        {
+          "declaration": "HarmonicMeasure.Approximation.dilation_piece_mixture_energy_bound",
+          "file": "Proofs/HarmonicMeasure/PieceMixtureEnergy.lean",
+          "line": 61
+        },
+        {
+          "declaration": "HarmonicMeasure.Approximation.local_capacity_lower_of_dilation_pieces",
+          "file": "Proofs/HarmonicMeasure/PieceCapacityWitness.lean",
+          "line": 19
+        }
+      ]
+    },
+    {
+      "id": "display-56",
+      "section": "7",
+      "source_lines": [
+        760,
+        762
+      ],
+      "hypotheses": "Actual measurable disjoint finite-hit partition,positive total hit mass,compact nonpolar self-similar target.",
+      "statement": "The normalised matched mass in a cell is at most its landing probability P_i.",
+      "coverage": "theorem",
+      "references": [
+        {
+          "declaration": "HarmonicMeasure.WitnessEntropy.normalizedEventWitness",
+          "file": "Proofs/NormalizedEventWitness.lean",
+          "line": 24
+        },
+        {
+          "declaration": "HarmonicMeasure.WitnessEntropy.normalizedEventWitness_le_piece",
+          "file": "Proofs/NormalizedEventWitness.lean",
+          "line": 33
+        },
+        {
+          "declaration": "HarmonicMeasure.Heat.selfSimilarFirstPiece_real_normalized_weight",
+          "file": "Proofs/HarmonicMeasure/SelfSimilarHitWeights.lean",
+          "line": 33
+        },
+        {
+          "declaration": "HarmonicMeasure.Heat.selfSimilar_sphere_finite_hit_real_pos",
+          "file": "Proofs/HarmonicMeasure/SelfSimilarHitWeights.lean",
+          "line": 20
+        }
+      ]
+    },
+    {
+      "id": "display-57",
+      "section": "7",
+      "source_lines": [
+        764,
+        766
+      ],
+      "hypotheses": "Actual matching,growth of canonical restriction,positive hit denominator,fine class,bandwidth<=eta*n+2.",
+      "statement": "The fine-cell matched mass is at most C_F b_ℓ^s, in turn at most C_F 2^(s(ηn + 2))m_i^s.",
+      "coverage": "consequence",
+      "note": "Normalise the numerator growth estimate and apply the comparison of the band radius with the mesh.",
+      "references": [
+        {
+          "declaration": "HarmonicMeasure.Heat.exists_uniform_matched_fine_hit_growth_constant",
+          "file": "Proofs/HarmonicMeasure/MatchedFineGrowth.lean",
+          "line": 19
+        },
+        {
+          "declaration": "HarmonicMeasure.WitnessEntropy.normalizedEventWitness_growth_bound",
+          "file": "Proofs/NormalizedFineWitness.lean",
+          "line": 61
+        },
+        {
+          "declaration": "HarmonicMeasure.Approximation.physicalBand_radius_ratio",
+          "file": "Proofs/HarmonicMeasure/PhysicalDyadicBands.lean",
+          "line": 74
+        },
+        {
+          "declaration": "HarmonicMeasure.Heat.exists_physical_entropy_event_data",
+          "file": "Proofs/HarmonicMeasure/PhysicalEntropyEventData.lean",
+          "line": 23
+        }
+      ]
+    },
+    {
+      "id": "display-58",
+      "section": "7",
+      "source_lines": [
+        768,
+        771
+      ],
+      "hypotheses": "Finite probability P,0<=M_i<=P_i,fine-supported witness,total M>0,levels<=C0*n,residual sum(P-M)->0,actual growth/bandwidth.",
+      "statement": "The full entropy dominates the matched subentropy and gives the fine contraction sum with the stated scale and exceptional-mass errors.",
+      "coverage": "consequence",
+      "note": "The first subentropy inequality includes zero weights. Collect the fine-growth, residual and scale errors in the second estimate. Any fixed logarithmic correction vanishes after normalisation.",
+      "references": [
+        {
+          "declaration": "HarmonicMeasure.WitnessEntropy.entropyNatural_dominates_witness_conditional",
+          "file": "Proofs/ConditionalWitnessEntropy.lean",
+          "line": 27
+        },
+        {
+          "declaration": "HarmonicMeasure.WitnessEntropy.entropyNatural_lower_of_fine_bounds",
+          "file": "Proofs/FineWitnessEntropy.lean",
+          "line": 18
+        },
+        {
+          "declaration": "HarmonicMeasure.WitnessEntropy.crossEntropy_fine_witness_budget",
+          "file": "Proofs/FiniteWitnessBudget.lean",
+          "line": 20
+        },
+        {
+          "declaration": "HarmonicMeasure.Heat.exists_physical_entropy_event_data",
+          "file": "Proofs/HarmonicMeasure/PhysicalEntropyEventData.lean",
+          "line": 23
+        }
+      ]
+    },
+    {
+      "id": "display-59",
+      "section": "7",
+      "source_lines": [
+        785,
+        789
+      ],
+      "hypotheses": "Actual ergodic companion law,one-step cylinder bounds(1-epsilon)P,(1+epsilon)P,epsilon>=0,finite alphabet,true contractions; canonical theorem constructs law.",
+      "statement": "The equilibrium dimension is bounded below by ((1 − ε_n)H(P) − log(1 + ε_n))/((1 + ε_n)Λ).",
+      "coverage": "theorem",
+      "references": [
+        {
+          "declaration": "HarmonicMeasure.SelfSimilar.SimilaritySystem.physical_dimension_lower_of_one_step",
+          "file": "Proofs/HarmonicMeasure/SelfSimilarDimensionLower.lean",
+          "line": 72
+        },
+        {
+          "declaration": "HarmonicMeasure.SelfSimilar.entropyTwo_lower_of_sandwich",
+          "file": "Proofs/HarmonicMeasure/SelfSimilarEntropy.lean",
+          "line": 62
+        },
+        {
+          "declaration": "HarmonicMeasure.SelfSimilar.meanLogContractionTwo_upper_of_bound",
+          "file": "Proofs/HarmonicMeasure/SelfSimilarEntropy.lean",
+          "line": 73
+        }
+      ]
+    },
+    {
+      "id": "display-60",
+      "section": "Appendix A",
+      "source_lines": [
+        804,
+        807
+      ],
+      "hypotheses": "Full t in[0,2],p in[-2,infinity),c=329/500,T0=4/53,tau=99/500.",
+      "statement": "The certificate controls P(t,p) − (329/500)(p − 4t/53) on 0 ≤ t ≤ 2 and −2 ≤ p < ∞.",
+      "coverage": "theorem",
+      "references": [
+        {
+          "declaration": "HarmonicMeasure.Scalar.cubic_certificate",
+          "file": "Proofs/HarmonicMeasure/ScalarCertificate.lean",
+          "line": 85
+        },
+        {
+          "declaration": "HarmonicMeasure.Scalar.slope",
+          "file": "Proofs/HarmonicMeasure/ScalarCore.lean",
+          "line": 30
+        },
+        {
+          "declaration": "HarmonicMeasure.Scalar.target",
+          "file": "Proofs/HarmonicMeasure/ScalarCore.lean",
+          "line": 31
+        }
+      ]
+    },
+    {
+      "id": "display-61",
+      "section": "Appendix A",
+      "source_lines": [
+        811,
+        814
+      ],
+      "hypotheses": "Cubic F,u<v,x in[u,v]; identity algebraic for all real endpoints/interpolation parameter.",
+      "statement": "For a cubic on [u,v], the Bernstein controls are F(u), F(u) + (v − u)F′(u)/3, F(v) − (v − u)F′(v)/3 and F(v).",
+      "coverage": "theorem",
+      "references": [
+        {
+          "declaration": "HarmonicMeasure.Scalar.poly_bernstein_identity",
+          "file": "Proofs/HarmonicMeasure/ScalarCore.lean",
+          "line": 116
+        },
+        {
+          "declaration": "HarmonicMeasure.Scalar.poly_bernstein_lower",
+          "file": "Proofs/HarmonicMeasure/ScalarCore.lean",
+          "line": 127
+        },
+        {
+          "declaration": "HarmonicMeasure.Scalar.rational_bernstein_lower",
+          "file": "Proofs/HarmonicMeasure/ScalarGrid.lean",
+          "line": 86
+        }
+      ]
+    }
+  ],
+  "background": [
+    {
+      "id": "B01",
+      "section": "1",
+      "source_lines": [
+        52,
+        52
+      ],
+      "claim": "Dahlberg: harmonic measure and surface measure are mutually absolutely continuous on bounded Lipschitz domains, hence dimension d-1.",
+      "source": "Dahlberg",
+      "coverage": "Dahlberg's theorem is cited as background."
+    },
+    {
+      "id": "B02",
+      "section": "1",
+      "source_lines": [
+        60,
+        60
+      ],
+      "claim": "Strong maximum principle: harmonic measures with different poles in the same domain have the same null sets.",
+      "source": "Standard maximum principle; source Section 2",
+      "coverage": "Mutual absolute continuity of Brownian exit laws at interior poles gives equality of their upper dimensions."
+    },
+    {
+      "id": "B03",
+      "section": "1",
+      "source_lines": [
+        60,
+        60
+      ],
+      "claim": "Restricting to bounded domains leaves D_d unchanged, by exhaustion.",
+      "source": "Source Section 2",
+      "coverage": "Exhaustion by bounded domains gives the same dimension supremum."
+    },
+    {
+      "id": "B04",
+      "section": "1",
+      "source_lines": [
+        62,
+        62
+      ],
+      "claim": "Jones--Wolff: planar harmonic measure has upper Hausdorff dimension <=1, and the disc attains 1, so D_2=1.",
+      "source": "JW",
+      "coverage": "The planar Jones–Wolff theorem and the disk example are background."
+    },
+    {
+      "id": "B05",
+      "section": "1",
+      "source_lines": [
+        62,
+        62
+      ],
+      "claim": "Bourgain: D_d<d for integer d>=3.",
+      "source": "Bourgain",
+      "coverage": "The uniform dimension theorem implies positivity of Bourgain's constant."
+    },
+    {
+      "id": "B06",
+      "section": "1",
+      "source_lines": [
+        62,
+        62
+      ],
+      "claim": "Wolff constructed R^3 snowflakes with harmonic measure dimension >2.",
+      "source": "Wolff",
+      "coverage": "Wolff's three-dimensional snowflake is an external example."
+    },
+    {
+      "id": "B07",
+      "section": "1",
+      "source_lines": [
+        62,
+        62
+      ],
+      "claim": "Lewis--Verchota--Vogel: in every d>=3, snowflakes have harmonic measure dimension >d-1 on each side; hence 0<b_d<1.",
+      "source": "LVV Corollary 2",
+      "coverage": "The examples of Lewis, Verchota and Vogel give the external upper bound b_d < 1."
+    },
+    {
+      "id": "B08",
+      "section": "1",
+      "source_lines": [
+        64,
+        64
+      ],
+      "claim": "Bishop conjecture: D_d<=d-1/(d-1); Tolsa attributes stronger conjecture b_d=1/(d-1) to Bishop--Jones. These are conjectures, not assumed facts.",
+      "source": "Bishop Conjecture 7; Tolsa; Jones",
+      "coverage": "The upper-bound conjecture and the proposed sharp value are distinguished in the public theorem guide."
+    },
+    {
+      "id": "B09",
+      "section": "1",
+      "source_lines": [
+        64,
+        64
+      ],
+      "claim": "Prior numerical lower bounds b_3>=10^-15 and b_4>=2*10^-26.",
+      "source": "BG Theorem 1.2",
+      "coverage": "Historical numerical bounds are cited for comparison."
+    },
+    {
+      "id": "B10",
+      "section": "1",
+      "source_lines": [
+        64,
+        64
+      ],
+      "claim": "Improved b_3>=10^-5, b_4>=10^-7, and b_d>=(d-1)^(-(2d+6.12*sqrt d)).",
+      "source": "ABG Theorems 1.1 and 7.2",
+      "coverage": "The earlier numerical constants and their dependence on dimension are historical comparisons."
+    },
+    {
+      "id": "B11",
+      "section": "1",
+      "source_lines": [
+        69,
+        69
+      ],
+      "claim": "For every d>=3, 2/3>1/(d-1), so Theorem 1.1 proves strict Bishop inequality and rules out the conjectured equality.",
+      "source": "Arithmetic consequence of Theorem 1.1",
+      "coverage": "The strict dimension comparison and exclusion of equality are proved in BishopConsequences."
+    },
+    {
+      "id": "B12",
+      "section": "1",
+      "source_lines": [
+        84,
+        84
+      ],
+      "claim": "Theorem 1.2 yields D_3-2<4/49, in contrast with conjectured 1/2.",
+      "source": "Arithmetic consequence of Theorem 1.2",
+      "coverage": "The strict bound on D₃ − 2 is a consequence of the three-dimensional theorem."
+    },
+    {
+      "id": "B13",
+      "section": "1",
+      "source_lines": [
+        85,
+        85
+      ],
+      "claim": "Theorem 1.2 plus snowflake examples gives 1-exp(-2)<b_d<1 for all d>=3.",
+      "source": "Theorem 1.2 and LVV",
+      "coverage": "The lower inequality follows from the new dimension bound. The upper inequality uses the cited examples."
+    },
+    {
+      "id": "B14",
+      "section": "1",
+      "source_lines": [
+        89,
+        89
+      ],
+      "claim": "Products with R give D_(d+1)>=D_d+1; hence b_d is nonincreasing and converges to a limit in [1-exp(-2),b_3]. Exact limit and D_3 remain open.",
+      "source": "ABG (1.4) and monotone convergence",
+      "coverage": "The product inequality and the ensuing monotonicity and limit assertion are outside the formal proof."
+    },
+    {
+      "id": "B15",
+      "section": "1",
+      "source_lines": [
+        89,
+        89
+      ],
+      "claim": "For every d>=2 there is a domain whose harmonic measure has upper packing dimension d.",
+      "source": "GM Theorem 1.1",
+      "coverage": "The packing-dimension examples are external background."
+    },
+    {
+      "id": "B16",
+      "section": "1",
+      "source_lines": [
+        90,
+        90
+      ],
+      "claim": "Carleson used entropy for planar four-corner Cantor sets; Makarov says restricting to Cantor boundary gives the same planar dimension supremum.",
+      "source": "Carleson Section 4; Makarov Section 5",
+      "coverage": "The planar entropy and Cantor-boundary results supply historical context."
+    },
+    {
+      "id": "B17",
+      "section": "2",
+      "source_lines": [
+        155,
+        155
+      ],
+      "claim": "For compact nonpolar K, equilibrium potential <=1 everywhere, equals 1 quasi-everywhere on K, e_K(K)=cap(K), and I(mu_K)=1/cap(K).",
+      "source": "Landkof Chapter II",
+      "coverage": "The capacitary charge, its energy and the relevant everywhere and quasi-everywhere potential bounds are proved."
+    },
+    {
+      "id": "B18",
+      "section": "2",
+      "source_lines": [
+        164,
+        164
+      ],
+      "claim": "Finite Borel measure density estimate: a restricted measure with ball upper bound r^t charges no set of Hausdorff dimension <t.",
+      "source": "Mattila Theorem 6.9(1)",
+      "coverage": "Formal ball-mass and Hausdorff-measure estimates supply the specialisation needed here."
+    },
+    {
+      "id": "B19",
+      "section": "2",
+      "source_lines": [
+        169,
+        169
+      ],
+      "claim": "From a uniform sphere of radius R enclosing F, unconditioned first-hit distribution on F is c_d R^-q e_F; conditioned law is mu_F.",
+      "source": "MP Theorems 3.50 and 8.33",
+      "coverage": "The surrounding-sphere first-hit law is identified with a multiple of the canonical capacitary charge."
+    },
+    {
+      "id": "B20",
+      "section": "2",
+      "source_lines": [
+        181,
+        181
+      ],
+      "claim": "Equilibrium energy plus heat L2 contraction gives integral |grad v|^2<=M.",
+      "source": "Standard energy identity and heat contraction",
+      "coverage": "Weak-gradient representation, heat contraction and the canonical energy identity give the vacancy bound."
+    },
+    {
+      "id": "B21",
+      "section": "3",
+      "source_lines": [
+        214,
+        214
+      ],
+      "claim": "Savin area comparison for vertices of sliding paraboloids and their contacts; source integrates in opening.",
+      "source": "Savin Lemma 2.1",
+      "coverage": "The required smooth contact and weighted area estimates are proved for this application."
+    },
+    {
+      "id": "B22",
+      "section": "3",
+      "source_lines": [
+        245,
+        245
+      ],
+      "claim": "Area formula for locally Lipschitz maps is used for determinant-weighted contact integration.",
+      "source": "AFP Theorem 2.71, Remark 2.72",
+      "coverage": "The contact calculation applies Mathlib's change-of-variables and area results."
+    },
+    {
+      "id": "B23",
+      "section": "5",
+      "source_lines": [
+        473,
+        473
+      ],
+      "claim": "Semiconvexity implies nonnegative singular jump and Cantor parts of the derivative of F_epsilon after the stated monotone composition.",
+      "source": "AFP Section 3.2",
+      "coverage": "A monotone-shift argument handles the integrated singular contribution. The full narrative BV decomposition is outside this argument."
+    },
+    {
+      "id": "B24",
+      "section": "7",
+      "source_lines": [
+        782,
+        782
+      ],
+      "claim": "Urbański--Zdunik construct invariant probability with bounded positive density relative to harmonic measure for conservative planar conformal systems; paper proves its own higher-dimensional version.",
+      "source": "UZ Theorem 2.7",
+      "coverage": "The cited planar result is background. Companion measures, invariance and ergodicity for the higher-dimensional application are proved."
+    },
+    {
+      "id": "B25",
+      "section": "7",
+      "source_lines": [
+        788,
+        788
+      ],
+      "claim": "Shannon--McMillan--Breiman and Birkhoff give almost sure entropy/contraction limits for invariant ergodic symbolic nu.",
+      "source": "Petersen Sections 2.2 and 6.2",
+      "coverage": "The symbolic dimension limits use the cited Lean versions of Birkhoff, Maker and Shannon–McMillan–Breiman."
+    },
+    {
+      "id": "B26",
+      "section": "7",
+      "source_lines": [
+        795,
+        795
+      ],
+      "claim": "For any compact nonpolar K, mu_K(B(x,r))<=r^q/(c_d cap K), hence upper_dim_H(mu_K)>=q.",
+      "source": "Potential bound and mass distribution principle",
+      "coverage": "Ball growth of the equilibrium measure gives the lower dimension bound d − 2."
+    },
+    {
+      "id": "B27",
+      "section": "7",
+      "source_lines": [
+        798,
+        798
+      ],
+      "claim": "Dilation by a>0 multiplies capacity by a^(d-2), pushes forward normalised equilibrium measures, and preserves dimensions and relative separation.",
+      "source": "Homogeneity of Newtonian kernel",
+      "coverage": "Under positive homotheties the formal proofs transport capacities, probabilities, finite charges and exact dimensions."
+    },
+    {
+      "id": "B28",
+      "section": "7",
+      "source_lines": [
+        801,
+        801
+      ],
+      "claim": "Complement of separated self-similar K is connected; equilibrium and harmonic measures have same null sets, giving the reverse inequality in the supremum identity.",
+      "source": "Source cylinder-ball path argument and maximum principle",
+      "coverage": "The separated attractor has path-connected complement. The equilibrium measure has the same null sets as the exit law at each exterior pole."
+    },
+    {
+      "id": "B29",
+      "section": "6",
+      "source_lines": [
+        624,
+        624
+      ],
+      "claim": "Affine positive harmonic functions and Newtonian kernel realise h=0 and h=m/(m-1) locally, with equal tangential Hessian eigenvalues. Geometric realisability of their two-point limiting mixture remains open.",
+      "source": "Direct differentiation in source",
+      "coverage": "The affine and Newtonian profiles, including their derivatives, are proved. Realisation of the two-point mixture remains open."
+    }
+  ]
+}

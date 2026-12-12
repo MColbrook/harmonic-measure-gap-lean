@@ -1,0 +1,100 @@
+module
+
+public import HarmonicMeasure.MatrixScalarComparison
+public import HarmonicMeasure.QuadraticEndpoint
+
+@[expose] public section
+
+
+/-! The same actual endpoint law, with its tail and the explicit short-endpoint
+probability bound retained for removing the radial cutoff. All weights are
+quantified after this one law is chosen. -/
+
+noncomputable section
+open Set Filter MeasureTheory Matrix
+open scoped Topology BigOperators ComplexOrder
+
+namespace HarmonicMeasure.Contact
+
+theorem exists_matrix_scalar_comparison_with_quadratic_tail {m : ℕ} (hm : 1≤m)
+    {T : Matrix (Fin m) (Fin m) ℝ} (hT : T.IsHermitian) (u : Fin m → ℝ)
+    (h h₀ X : ℝ) (hh : h≤h₀) (hX : 0<X) (hX2 : X≤2)
+    (htrace : T.trace = -h) (hEnd : (1-X • T).PosSemidef) :
+    ∃ ν : Measure ℝ, IsProbabilityMeasure ν ∧ ν (Ioc (0 : ℝ) X)ᶜ=0 ∧
+      (∀ᵐ t ∂ν, Relaxation.EndpointAdmissible m h t) ∧
+      (∀ z ∈ Ico (0 : ℝ) X, ν (Ioi z)=
+        ENNReal.ofReal (Matrix.det (1-z • T)/(1+h*z/(m : ℝ))^m)) ∧
+      (∀ L : ℝ, 0≤L → (∀ i, |hT.eigenvalues i|≤L) →
+        ∀ z ∈ Ico (0 : ℝ) X, z*L≤1/2 →
+          (ν (Iic z)).toReal≤(2*(3 : ℝ)^m/(1/2 : ℝ)^m)*(z*L)^2) ∧
+      ∀ G : ℝ → ℝ, Relaxation.IsWeight G → ∀ ε : ℝ, 0<ε →
+        Integrable (fun t => Relaxation.endpoint m (Relaxation.cutoffWeight G ε) h t) ν ∧
+        (∫ t, Relaxation.endpoint m (Relaxation.cutoffWeight G ε) h t ∂ν) ≤
+          ∫ z in (0 : ℝ)..X, radialIntegrand (Matrix.det (1-z • T))
+            (mixedJacobian T u h₀ z) (Relaxation.cutoffWeight G ε z)
+              (deriv (Relaxation.cutoffWeight G ε) z) z := by
+  obtain ⟨ν, hν, hs, had, htail, havg⟩ :=
+    exists_matrix_endpoint_averaging hm hT h X hX hX2 htrace hEnd
+  refine ⟨ν, hν, hs, had, htail, ?_, ?_⟩
+  · intro L hL hbound z hz hzL
+    exact matrix_endpoint_small_mass hm hT h L z htrace hL hbound hz.1 hzL ν hν (htail z hz)
+  · intro G hG ε hε
+    let L := Relaxation.cutoffWeight G ε
+    let J : ℝ → ℝ := fun z => Matrix.det (1-z • T)
+    let C : ℝ → ℝ := fun z => (1+h*z/(m : ℝ))^m
+    let U : ℝ → ℝ := fun z => J z/C z
+    let k : ℝ → ℝ := fun z => radialIntegrand (C z) (h*C z) (L z) (deriv L z) z
+    let j : ℝ → ℝ := fun z => radialIntegrand (J z) (mixedJacobian T u h₀ z)
+      (L z) (deriv L z) z
+    have hInterior : ∀ z ∈ Ico (0 : ℝ) X, (1-z • T).PosDef :=
+      shifted_posDef_before_endpoint hT X hX hEnd
+    have hU : ∀ z ∈ Ioo (0 : ℝ) X, 0≤U z := by
+      intro z hz
+      exact (matrix_ratio_bounds hm hT h X hX htrace hInterior z ⟨hz.1.le, hz.2⟩).1.le
+    have hXi : Relaxation.EndpointAdmissible m h X :=
+      ⟨hX, hX2, semidefinite_endpoint_trace hT h X htrace hEnd⟩
+    have hki : IntervalIntegrable k volume 0 X :=
+      (axial_integral_identity_literal_cutoff hm hG hε h hXi).1
+    have hkiOn : IntegrableOn k (Ioo (0 : ℝ) X) :=
+      (intervalIntegrable_iff_integrableOn_Ioo_of_le hX.le).1 hki
+    obtain ⟨hpInt, hUkInt⟩ := endpoint_law_integrability ν hν U X hX hs hU
+      (fun z hz => htail z ⟨hz.1.le, hz.2⟩) k hkiOn
+    have hAE : (fun t => ∫ z in (0 : ℝ)..t, k z) =ᵐ[ν]
+        (fun t => Relaxation.endpoint m L h t) := by
+      filter_upwards [had] with t ht
+      exact (axial_integral_identity_literal_cutoff hm hG hε h ht).2
+    have hRInt : Integrable (fun t => Relaxation.endpoint m L h t) ν := hpInt.congr hAE
+    have hJ : Continuous J := by
+      exact (show Continuous (fun z : ℝ => (1 : Matrix (Fin m) (Fin m) ℝ)-z • T) by fun_prop).matrix_det
+    have hjInt : IntervalIntegrable j volume 0 X :=
+      radialIntegrand_integrable_literal_cutoff J (mixedJacobian T u h₀) hJ
+        (mixedJacobian_continuous T u h₀) hG hε hX hX2
+    have hjOn : IntegrableOn j (Ioo (0 : ℝ) X) :=
+      (intervalIntegrable_iff_integrableOn_Ioo_of_le hX.le).1 hjInt
+    have hγ := cutoff_gamma_derivative_nonnegative hG hε hX hX2
+    have hpoint : ∀ᵐ z ∂volume.restrict (Ioo (0 : ℝ) X), U z*k z≤j z := by
+      filter_upwards [hγ, ae_restrict_mem measurableSet_Ioo] with z hγz hz
+      have hpd := hInterior z ⟨hz.1.le, hz.2⟩
+      have hM : h*J z≤mixedJacobian T u h₀ z :=
+        mixed_hessian_term_lower hpd u h h₀ z hz.1.le hh
+      have hb : 0<1+h*z/(m : ℝ) := comparison_factor_positive hm hT.eigenvalues h z
+        (eigenvalue_trace hT htrace) ((shifted_posDef_iff hT z).mp hpd)
+      have hC : C z≠0 := (pow_pos hb m).ne'
+      have hmono := radialIntegrand_mono_in_M (J z) (mixedJacobian T u h₀ z)
+        h (L z) (deriv L z) z hz.1 hM hγz
+      change (J z/C z)*radialIntegrand (C z) (h*C z) (L z) (deriv L z) z≤_
+      rw [← radialIntegrand_factor (J z) (C z) h (L z) (deriv L z) z hC]
+      exact hmono
+    have hbound : (∫ z in (0 : ℝ)..X, U z*k z)≤∫ z in (0 : ℝ)..X, j z := by
+      rw [intervalIntegral.integral_of_le hX.le, intervalIntegral.integral_of_le hX.le,
+        integral_Ioc_eq_integral_Ioo, integral_Ioc_eq_integral_Ioo]
+      exact integral_mono_ae hUkInt hjOn hpoint
+    refine ⟨hRInt, ?_⟩
+    calc
+      (∫ t, Relaxation.endpoint m L h t ∂ν) = ∫ t, (∫ z in (0 : ℝ)..t, k z) ∂ν :=
+        integral_congr_ae hAE.symm
+      _ = ∫ z in (0 : ℝ)..X, U z*k z := havg k hkiOn
+      _ ≤ ∫ z in (0 : ℝ)..X, j z := hbound
+
+
+end HarmonicMeasure.Contact

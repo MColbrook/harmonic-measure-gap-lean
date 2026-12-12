@@ -1,0 +1,32 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "PalomarHarmonic.theorem_1_1",
+    "PalomarHarmonic.theorem_1_2",
+    "PalomarHarmonic.theorem_1_3",
+    "PalomarHarmonic.theorem_1_3_sup_two",
+    "PalomarHarmonic.theorem_1_3_sup_any",
+    "PalomarHarmonic.lemma_2_1",
+    "PalomarHarmonic.lemma_2_2",
+    "PalomarHarmonic.lemma_3_1",
+    "PalomarHarmonic.proposition_3_2",
+    "PalomarHarmonic.lemma_4_1",
+    "PalomarHarmonic.lemma_4_2",
+    "PalomarHarmonic.lemma_4_3",
+    "PalomarHarmonic.proposition_5_1",
+    "PalomarHarmonic.lemma_6_1",
+    "PalomarHarmonic.corollary_6_2",
+    "PalomarHarmonic.theorem_6_3",
+    "PalomarHarmonic.lemma_7_1"
+  ],
+  "definition_names": [
+    "PalomarHarmonic.brownian",
+    "PalomarHarmonic.equilibrium"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ]
+}

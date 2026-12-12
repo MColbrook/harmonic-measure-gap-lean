@@ -1,0 +1,122 @@
+version: v0.4
+project:
+  name: A dimension-independent gap for harmonic measure
+  description: >-
+    Let D_d denote the supremum of the upper Hausdorff dimension of harmonic
+    measure over domains in Euclidean d-space. We formalise in Lean the bound
+    D_d ≤ d − 2/3 for every d ≥ 3. This strictly improves Bishop’s conjectured
+    upper bound d − 1/(d − 1) and rules out the proposed sharp value
+    D_d = d − 1/(d − 1) in every such dimension. We obtain the sharper bounds
+    D₃ < 102/49 and D_d < d − 1 + exp(−2) for d ≥ 4. We also prove that each
+    compact nonpolar set in these dimensions admits separated self-similar
+    approximations whose capacities and equilibrium probabilities converge.
+    The approximating probabilities are exact dimensional, and their dimensions
+    have lower limit at least the upper Hausdorff dimension of the limiting measure.
+  authors:
+    - Matthew J. Colbrook
+    - Siavash Sadeghi
+  responsible_maintainers:
+    - Matthew J. Colbrook
+  license: Apache-2.0
+classification:
+  arxiv: [math.CA, math.PR]
+  msc2020: [28A78, 28A80, 31B15, 31B25, 47D07, 60J65]
+sources:
+  - title: A dimension-independent gap for harmonic measure
+    authors: [Matthew J. Colbrook, Siavash Sadeghi]
+    id: arXiv:2612.11001v1
+    type: paper
+    location: Sections 1–7 and Appendix A
+    relationship: formalizes
+    author_endorsement: participated
+    note: "Manuscript DOI 10.5281/zenodo.24934027. The theorem numbering follows the paper."
+  - title: Some questions concerning harmonic measure
+    authors: [Christopher J. Bishop]
+    id: 10.1007/978-1-4612-2898-1_7
+    type: paper
+    location: Conjecture 7
+    relationship: background
+  - title: Interactions between quantitative rectifiability, singular integrals, and boundary value problems for harmonic functions
+    authors: [Xavier Tolsa]
+    id: 10.1137/25M1804054
+    type: paper
+    location: Discussion following Question 6.5
+    relationship: background
+    note: Records the sharp-value conjecture attributed to Bishop and Jones.
+related_formalizations:
+  - id: https://github.com/leanprover-community/mathlib4/tree/56a005855ea17e0b0958f73ec801ae140b0a1679
+    relationship: builds-on
+    note: Analysis, probability, integration and Hausdorff dimension.
+  - id: https://github.com/scottnarmstrong/MarkovProcess/tree/2486404169c10c774164626503aba4ed7c1f0da5
+    relationship: builds-on
+    note: Construction of Brownian paths, stopping times and the strong Markov property.
+  - id: https://github.com/scottnarmstrong/EllipticRegularityLean/tree/1e29da02bcc6e3c2359a5b8e0559e76d02ec4002
+    relationship: builds-on
+    note: Selected sources on Euclidean, Sobolev and elliptic theory.
+  - id: https://github.com/makmanx/makmanx.github.io/tree/e2a5ea98194ce82d5828af6a5d0651c001d30e9b
+    relationship: adapts
+    note: Capacity, weak gradients, minimisers and flux from the bm-compact development of Murat Akman.
+  - id: https://github.com/sascha2718/lean-fractal-geometry/tree/2f3f2589cf364811ba240b2195a583cd2228f870
+    relationship: builds-on
+    note: Ergodic theorems, symbolic natural extensions and Bernoulli measures.
+  - id: https://github.com/ckkogler/exact-overlaps-one-dim-lean/tree/99c43adec5c5127ff9a65663641fe51f57c8f7d3
+    relationship: adapts
+    note: Independence and block laws for Bernoulli sequences, adapted to arbitrary finite prefixes.
+  - id: https://github.com/alerad/leancert/tree/44b323a0d6af00211d5013f6e021432db032087c
+    relationship: builds-on
+    note: Rational enclosures for logarithms used in the kernel-checked scalar bounds.
+automation:
+  methods:
+    - method: agent
+      models: [OpenAI Codex (GPT-6 family)]
+      framework: OpenAI Codex
+      tool_setup: Lean 4.35.0, Mathlib, LeanCert and the toolchain's Lean Comparator.
+  notes: >-
+    Matthew J. Colbrook and Siavash Sadeghi checked all the Lean statements
+    from the paper against their mathematical formulations. OpenAI Codex
+    generated Lean proof code and adapted existing formal libraries. Separate
+    AI reviews examined statement fidelity, proof applications and exposition.
+    Some AI reviewers also contributed supporting lemmas.
+review:
+  status: author-verified
+  reviewers:
+    - Matthew J. Colbrook
+    - Siavash Sadeghi
+    - OpenAI Codex (AI reviews of statement fidelity, proofs and exposition)
+  notes: >-
+    The authors declare that Matthew J. Colbrook and Siavash Sadeghi checked
+    all the Lean statements from the paper against their mathematical
+    formulations. This declaration concerns the statements. The proof terms
+    are checked by the kernels. The scope of the separate AI reviews is
+    described in docs/verification.md.
+status:
+  scope: >-
+    All fifteen numbered results and the two supremum identities of Theorem 1.3.
+    The correspondence with supporting equations, including differences in the
+    proofs and intermediate estimates outside the formalisation, is given in
+    docs/results.md and docs/correspondence.json.
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: [propext, Classical.choice, Quot.sound]
+  main_results:
+    - declaration: PalomarHarmonic.theorem_1_1
+      file: Solution.lean
+    - declaration: PalomarHarmonic.theorem_1_2
+      file: Solution.lean
+    - declaration: PalomarHarmonic.theorem_1_3
+      file: Solution.lean
+    - declaration: PalomarHarmonic.theorem_1_3_sup_two
+      file: Solution.lean
+    - declaration: PalomarHarmonic.theorem_1_3_sup_any
+      file: Solution.lean
+fidelity:
+  divergences: >-
+    Theorem 1.3 allows any prescribed sequence of separation factors at least
+    two, including the sequences tending to infinity in the paper. An
+    alternative proof of Proposition 3.2 uses the stronger dimension bound.
+    The individual supporting formulas and their hypotheses are indexed in
+    docs/correspondence.json.
+alignment:
+  namespace: PalomarHarmonic
+  theorem_index: docs/results.md
+  formula_index: docs/correspondence.json
